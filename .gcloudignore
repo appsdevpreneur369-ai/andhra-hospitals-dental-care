@@ -3,12 +3,12 @@
 .git
 node_modules
 .next*
-qa
-docs
-tests
-images
+/qa
+/docs
+/tests
+/images
 public/images/opt
-credentials
+/credentials
 *.local.md
 *.local.json
 .env*
