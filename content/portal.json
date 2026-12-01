@@ -1,0 +1,14 @@
+{
+  "_note": "Links to this clinic's ClinicFlow247 pages (patient sign-in/registration, staff login, booking page). Platform clinics are addressed by path: clinicflow247.com/clinic/<slug>. A NEXT_PUBLIC_PORTAL_BASE_URL build arg wins on local/staging builds.",
+  "status": "placeholder",
+  "portalBaseUrl": "https://clinicflow247.com",
+  "clinicSlug": "andhra-hospitals-dental-care",
+  "paths": {
+    "login": "/clinic/{slug}/login",
+    "register": "/clinic/{slug}/register",
+    "forgotPassword": "/clinic/{slug}/forgot-password",
+    "clinicPage": "/clinic/{slug}",
+    "bookingPage": "/book/{slug}",
+    "staffLogin": "/login"
+  }
+}

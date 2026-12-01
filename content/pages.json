@@ -1,0 +1,73 @@
+{
+  "_note": "Per-page <title> (the suffix ' | Andhra Dental Care' is added when it fits in 60 characters), meta description (50–160 characters), H1 and intro. {{inCity}} becomes ' in <city>' once clinic.json has an approved address, and disappears until then — that is the main local-SEO switch.",
+  "home": {
+    "title": "Andhra Hospitals Dental Care{{inCity}} | MDS Dentists",
+    "description": "Dental clinic{{inCity}} with 4 MDS specialists: root canal, braces, aligners, implants, extractions and crowns. Mon–Sat 10–8:30. Book online.",
+    "absoluteTitle": true
+  },
+  "about": {
+    "title": "About Our Dental Clinic{{inCity}}",
+    "description": "Meet Andhra Hospitals Dental Care{{inCity}}: complete dental care under one roof, four MDS specialists and clear plans before treatment begins.",
+    "h1": "Complete dental care, under one roof",
+    "intro": "Four specialists, one front desk and one plan for your mouth. Here is how we work."
+  },
+  "doctors": {
+    "title": "Our Dental Specialists{{inCity}}",
+    "description": "Our MDS dentists{{inCity}}: an endodontist, an oral and maxillofacial surgeon, an orthodontist and a prosthodontist. Profiles and booking.",
+    "h1": "Meet your specialists",
+    "intro": "Each treatment is looked after by a dentist with postgraduate training in that field."
+  },
+  "treatments": {
+    "title": "Dental Treatments{{inCity}}",
+    "description": "Root canals, braces, clear aligners, dental implants, wisdom teeth, crowns, bridges, dentures and check-ups at Andhra Hospitals Dental Care.",
+    "h1": "Treatments we offer",
+    "intro": "What happens in each treatment, how many visits it usually takes and which specialist you will see."
+  },
+  "toothChart": {
+    "title": "Tooth Numbering Chart: Find Your Tooth",
+    "description": "Interactive tooth chart of all 32 adult teeth with Universal and FDI numbers. Tap a tooth to learn its name, common problems and who treats it.",
+    "h1": "Find your tooth",
+    "intro": "The same chart that is on our waiting-room wall. Tap the tooth that is troubling you to see its name, number and the specialist who can help."
+  },
+  "gallery": {
+    "title": "Clinic Photo Gallery",
+    "description": "Real photos of Andhra Hospitals Dental Care: the clinic front, reception, waiting lounge, consultation room and treatment room.",
+    "h1": "A look inside our clinic",
+    "intro": "Every photo here is of our own clinic."
+  },
+  "education": {
+    "title": "Dental Health Guides",
+    "description": "Plain-language guides on root canals, braces and aligners, wisdom teeth, extraction aftercare, missing teeth and caring for crowns.",
+    "h1": "Learn about your teeth",
+    "intro": "Short, practical guides on the questions patients ask most."
+  },
+  "faqs": {
+    "title": "Dental Clinic FAQs",
+    "description": "Answers about visiting Andhra Hospitals Dental Care{{inCity}}: timings, booking, specialists, costs, children, nerves and reminders.",
+    "h1": "Frequently asked questions",
+    "intro": "Still unsure about something? Call the clinic and ask."
+  },
+  "book": {
+    "title": "Book a Dental Appointment{{inCity}}",
+    "description": "Book an appointment at Andhra Hospitals Dental Care{{inCity}}. Choose your concern, see the right specialist and pick a time that suits you.",
+    "h1": "Book your appointment",
+    "intro": "Tell us what is bothering you, pick a day and time, and confirm with a code on your mobile."
+  },
+  "contact": {
+    "title": "Contact, Timings & Directions",
+    "description": "Call Andhra Hospitals Dental Care{{inCity}} on +91 88864 17272. Open Monday to Saturday, 10:00 AM to 8:30 PM. Directions and booking.",
+    "h1": "Visit or call us",
+    "intro": "Open Monday to Saturday. The front desk is one call away."
+  },
+  "emergency": {
+    "title": "Dental Emergency: First Aid & Help",
+    "description": "Toothache, a knocked-out tooth, swelling or bleeding? Quick first aid, hospital warning signs and the number for Andhra Hospitals Dental Care.",
+    "h1": "Dental emergency: what to do right now",
+    "intro": "What to do in the first minutes, and the number to ring."
+  },
+  "privacy": { "title": "Privacy Policy", "description": "What personal and health data Andhra Hospitals Dental Care holds, why it is held and how it is protected, in line with India's DPDP Act, 2023." },
+  "terms": { "title": "Terms of Use", "description": "The rules for using the Andhra Hospitals Dental Care website and online booking: confirmations, changes, cancellations and fair use." },
+  "disclaimer": { "title": "Medical Disclaimer", "description": "Pages on the Andhra Hospitals Dental Care site offer general education. Diagnosis and advice need an in-person dental examination." },
+  "cookies": { "title": "Cookie Policy", "description": "The browser storage the Andhra Hospitals Dental Care website uses, what each item is for and how you can control it in your browser." },
+  "notFound": { "title": "Page not found", "h1": "That page has gone missing", "intro": "The link may be old or mistyped. Try one of these instead:" }
+}

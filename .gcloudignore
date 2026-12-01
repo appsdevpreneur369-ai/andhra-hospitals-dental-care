@@ -1,0 +1,16 @@
+# Same idea as .dockerignore: only what the image build needs is uploaded to Cloud Build.
+.gcloudignore
+.git
+node_modules
+.next*
+qa
+docs
+tests
+images
+public/images/opt
+credentials
+*.local.md
+*.local.json
+.env*
+!.env.example
+*.log

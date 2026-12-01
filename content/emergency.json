@@ -1,0 +1,22 @@
+{
+  "status": "placeholder",
+  "availability": {
+    "status": "approved",
+    "_note": "Only the clinic's printed hours are promised. If the clinic offers after-hours cover, change the label, title, text and short line here.",
+    "label": "Urgent dental help",
+    "title": "In pain today? Call the clinic",
+    "text": "Toothache, swelling, a knocked-out tooth or bleeding that will not stop: ring us during clinic hours and say it is urgent, so the front desk can arrange the earliest possible visit.",
+    "short": "Urgent calls during clinic hours"
+  },
+  "title": "Dental emergency: what to do right now",
+  "lead": "Ring the clinic first. The steps below can limit damage and discomfort until you are seen.",
+  "hospitalWarning": "Some signs cannot wait for a dental chair. Choose hospital casualty at once for breathing or swallowing difficulty, swelling that creeps to the eye or neck, a swollen face with high fever, a suspected broken jaw, or bleeding that is still heavy after twenty minutes of pressure.",
+  "situations": [
+    { "title": "Throbbing toothache", "steps": ["Swish lukewarm salt water around the mouth, then floss that spot to free any stuck food.", "If you can safely take your usual painkiller, follow the label. Never hold a tablet against the gum.", "Call so the tooth can be examined as early as possible."] },
+    { "title": "A permanent tooth knocked out", "steps": ["Pick it up by the white crown and avoid touching the root.", "Soil can be rinsed off with a quick dip in milk; never rub the root or fold the tooth into paper.", "Seat it back in its socket and close gently on clean cotton. If that is not possible, keep it submerged in milk.", "Phone us immediately, because minutes matter for a knocked-out tooth."] },
+    { "title": "Cracked or chipped tooth", "steps": ["Rinse with warm water and keep any broken piece in milk or a clean box.", "A cold compress on the outside of the face keeps swelling down.", "Call us; a sharp edge can be smoothed to protect your tongue and cheek."] },
+    { "title": "Swollen face or gum", "steps": ["Hold a cloth-wrapped ice pack against the cheek. Avoid heat, which can help an infection spread.", "Call the same day.", "Fast-growing swelling, fever or trouble swallowing means hospital, not waiting."] },
+    { "title": "Bleeding after an extraction", "steps": ["Fold fresh gauze into a pad, set it on the socket and keep steady biting pressure for half an hour without peeking.", "Sit upright and avoid spitting, rinsing and hot drinks.", "If it is still bleeding heavily, call us or go to a hospital."] },
+    { "title": "Broken brace wire or bracket", "steps": ["Cover a sharp end with orthodontic wax.", "Do not cut or pull a wire yourself unless you have been shown how.", "Keep any loose piece and call to have it repaired."] }
+  ]
+}

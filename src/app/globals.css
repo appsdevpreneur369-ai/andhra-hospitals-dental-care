@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Andhra Hospitals Dental Care design system: warm ivory, deep teal, a crimson booking button and marigold accents,
+ * all from the clinic's own signboard, banner and walls. Signature shapes: the dental arch (rounded-top photo frames),
+ * the sunburst from the logo, and pill buttons. Colours come from content/brand.json.
+ */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+  body {
+    @apply bg-background text-text font-body antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+  h1, h2, h3, h4 {
+    @apply font-heading text-text;
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.012em;
+    overflow-wrap: break-word;
+  }
+  h1 { font-size: clamp(2.15rem, 4.6vw, 3.5rem); }
+  h2 { font-size: clamp(1.75rem, 3.2vw, 2.6rem); }
+  h3 { font-size: 1.2rem; line-height: 1.25; }
+  a { text-underline-offset: 4px; }
+  :focus-visible {
+    outline: 3px solid rgb(var(--c-primary));
+    outline-offset: 2px;
+    border-radius: 8px;
+  }
+  .on-dark :focus-visible { outline-color: rgb(var(--c-gold)); }
+  ::selection { background: rgb(var(--c-sage)); color: rgb(var(--c-navy)); }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .container-site { @apply mx-auto w-full max-w-site px-4 sm:px-6 lg:px-8; }
+  .section { @apply py-14 sm:py-20 lg:py-24; }
+  /* Eyebrow: small capitals with a short marigold rule. */
+  .eyebrow { @apply flex items-center gap-2.5 font-body text-[0.78rem] font-bold uppercase tracking-[0.16em] text-primary; }
+  .eyebrow::before { content: ''; @apply h-[3px] w-7 shrink-0 rounded-full bg-gold; }
+  .on-dark .eyebrow { @apply text-gold; }
+  .lead { @apply text-[1.06rem] leading-relaxed text-textSecondary sm:text-[1.18rem]; }
+  .card { @apply rounded-brand border border-border bg-surface; }
+  .btn { @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full px-6 py-3 text-center font-body text-[0.99rem] font-bold leading-tight transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-60; }
+  /* Main call to action: signboard crimson with white text. */
+  .btn-cta { @apply btn bg-cta text-onDark shadow-glow hover:bg-ctaHover; }
+  .btn-primary { @apply btn bg-primary text-onDark hover:bg-primaryHover; }
+  .btn-ghost { @apply btn border border-primary/30 bg-surface text-primaryDeep hover:border-primary hover:bg-tint; }
+  .btn-dark-ghost { @apply btn border border-onDark/40 text-onDark hover:border-onDark hover:bg-onDark/10; }
+  .btn-whatsapp { @apply btn bg-whatsapp text-onDark hover:brightness-110; }
+  .btn-light { @apply btn bg-surface text-primaryDeep hover:bg-tint; }
+  /* Used by the shared booking components. */
+  .btn-green { @apply btn-primary; }
+  .chip { @apply inline-flex min-h-[44px] items-center gap-2 rounded-full border border-border bg-surface px-4 py-2 text-[0.95rem] font-semibold text-text transition-colors hover:border-primary hover:bg-tint; }
+  .input { @apply min-h-[48px] w-full rounded-xl border border-border bg-surface px-3.5 text-base text-text placeholder:text-textSecondary focus:border-primary; }
+  /* Header navigation: plain text; hover and current page show a short marigold underline. */
+  .nav-link { @apply relative inline-flex h-[76px] items-center whitespace-nowrap px-3 text-[0.98rem] font-semibold text-text transition-colors hover:text-primary; }
+  .nav-link::after { content: ''; @apply absolute inset-x-3 bottom-4 h-[3px] origin-left scale-x-0 rounded-full bg-gold transition-transform duration-200; }
+  .nav-link:hover::after, .nav-link:focus-visible::after, .nav-link[aria-current='page']::after { @apply scale-x-100; }
+  .nav-link[aria-current='page'] { @apply text-primaryDeep; }
+  .mobile-nav-link { @apply flex min-h-[56px] items-center justify-between border-b border-border px-1 font-heading text-xl text-text hover:text-primary; }
+  .mobile-nav-link[aria-current='page'] { @apply text-primary; }
+  .icon-tile { @apply flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-tint text-primary; }
+  .prose-site { @apply max-w-prose text-text; }
+  .prose-site h2 { @apply mb-3 mt-10 text-[1.65rem]; }
+  .prose-site h3 { @apply mb-2 mt-8; }
+  .prose-site p, .prose-site ul, .prose-site ol { @apply mb-5; }
+  .prose-site ul { @apply list-disc space-y-2 pl-6; }
+  .prose-site ol { @apply list-decimal space-y-2 pl-6; }
+  .prose-site li::marker { color: rgb(var(--c-primary)); }
+  .prose-site a { @apply font-semibold text-primary underline; }
+  .prose-site strong { @apply font-bold text-text; }
+  .prose-site blockquote { @apply my-8 rounded-brand border-l-4 border-primary bg-tint px-5 py-4 text-[0.95rem] text-text; }
+  .prose-site blockquote p { @apply mb-0; }
+  .prose-site em { @apply text-textSecondary; }
+}
+
+@layer utilities {
+  /* Sections far below the fold skip style and layout work until they are about to scroll into view. */
+  .defer-render { content-visibility: auto; contain-intrinsic-size: auto 700px; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { scrollbar-width: none; }
+  .text-balance { text-wrap: balance; }
+  /* Warm page washes in pure CSS. */
+  .bg-hero { background-image: radial-gradient(60% 70% at 85% 10%, rgb(var(--c-sage) / 0.75), transparent 70%), radial-gradient(45% 55% at 0% 100%, rgb(var(--c-goldSoft)), transparent 70%); }
+  .bg-dots { background-image: radial-gradient(rgb(var(--c-primary) / 0.16) 1.5px, transparent 1.5px); background-size: 18px 18px; }
+  .bg-glow { background-image: radial-gradient(70% 80% at 100% 0%, rgb(var(--c-primary) / 0.45), transparent 70%), radial-gradient(40% 60% at 0% 100%, rgb(var(--c-gold) / 0.10), transparent 70%); }
+  .js-reveal .reveal { opacity: 0; transform: translateY(14px); transition: opacity .55s ease-out, transform .55s ease-out; }
+  .js-reveal .reveal.is-visible { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .js-reveal .reveal { opacity: 1; transform: none; } }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "ahdc-site",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node scripts/start.mjs",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "contrast": "node scripts/check-contrast.mjs",
+    "originality": "node scripts/check-originality.mjs",
+    "photos": "node scripts/prepare-photos.mjs",
+    "brand": "node scripts/generate-brand-assets.mjs",
+    "images": "node scripts/build-image-variants.mjs",
+    "prebuild": "node scripts/build-image-variants.mjs",
+    "predev": "node scripts/build-image-variants.mjs",
+    "check": "npm run lint && npm run typecheck && npm test && npm run contrast && npm run originality && npm run build",
+    "qa": "node scripts/qa/run-all.mjs",
+    "tenant": "node scripts/build-tenant.mjs",
+    "golive": "node scripts/check-golive.mjs"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "lucide-react": "^1.85.0",
+    "marked": "^18.4.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.7.1",
+    "axe-core": "^4.14.1",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "lighthouse": "^12.8.2",
+    "postcss": "^8.5.34",
+    "puppeteer-core": "^25.19.0",
+    "tailwindcss": "3.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^5.1.2"
+  }
+}

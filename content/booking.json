@@ -1,0 +1,29 @@
+{
+  "status": "placeholder",
+  "_note": "Booking popup + wizard (docs/BOOKING.md). 'mode' is the preferred mode; the site falls back automatically clinicflow -> enquiry -> whatsapp when a mode is unavailable, and never shows a success the API did not return. WhatsApp is offered only once clinic.json whatsapp is approved; until then the last resort is 'call the clinic'.",
+  "mode": "clinicflow",
+  "clinicflow": {
+    "_note": "Empty until the clinic is onboarded on a ClinicFlow247 environment. Build-time overrides: NEXT_PUBLIC_CLINICFLOW_API_URL, NEXT_PUBLIC_CLINICFLOW_CLINIC_SLUG, NEXT_PUBLIC_CLINICFLOW_CLINIC_ID. clinicId is optional (looked up from the slug).",
+    "apiBaseUrl": "",
+    "clinicSlug": "",
+    "clinicId": ""
+  },
+  "advanceDays": 30,
+  "otpResendSeconds": 30,
+  "allowDirectSpecialistBooking": true,
+  "defaultDoctor": "mounika",
+  "generalOption": { "label": "Not sure: please advise me", "doctors": ["mounika"] },
+  "popup": {
+    "_note": "Auto-opens once per browsing session after delaySeconds on desktop; never on page load and never on excludedPaths.",
+    "enabled": true,
+    "delaySeconds": 25,
+    "oncePerSession": true,
+    "showOnMobile": false,
+    "excludedPaths": ["/book", "/privacy", "/terms", "/disclaimer", "/cookies", "/emergency", "/contact", "/tooth-chart"]
+  },
+  "consent": "I have read the privacy policy and allow Andhra Hospitals Dental Care to reach me about this visit on WhatsApp, SMS, phone or email.",
+  "whatsappMessage": "Hello {{clinic}}, I would like an appointment.\nName: {{name}}\nMobile: {{phone}}\nConcern: {{problem}}\nDoctor: {{doctor}}\nPreferred date: {{day}}\nPreferred time: {{time}}\n(sent from your website)",
+  "enquiryMessage": "Website appointment request.\nConcern: {{problem}}\nDoctor: {{doctor}}\nPreferred date: {{day}}\nPreferred time: {{time}}",
+  "generalWhatsappMessage": "Hello {{clinic}}, I would like to ask something before I visit.",
+  "note": "Swollen face, bleeding that will not stop or severe pain? Do not wait for an online slot: call the clinic."
+}

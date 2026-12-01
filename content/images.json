@@ -1,0 +1,157 @@
+{
+  "_note": "Every image the site uses, by id. Components never reference /public paths directly. All photos are the clinic's own (supplied 1 Dec 2026), prepared by npm run photos. The logo is a vector redraw of the logo on the signboard and banner (public/brand/logo.svg) until the clinic sends its original artwork.",
+  "logo": {
+    "mark": {
+      "src": "/brand/logo-mark.png",
+      "width": 512,
+      "height": 640,
+      "alt": "Andhra Hospitals Dental Care logo",
+      "status": "placeholder"
+    },
+    "source": {
+      "src": "public/brand/logo.svg",
+      "_note": "Redrawn from the clinic banner. Replace with the original logo file when supplied, then npm run brand."
+    }
+  },
+  "images": {
+    "clinic-front": {
+      "src": "/images/photos/clinic-front.jpg",
+      "width": 1600,
+      "height": 1000,
+      "alt": "Andhra Hospitals Dental Care clinic front with its red and white signboard, timings and phone number",
+      "status": "approved",
+      "objectPosition": "50% 35%"
+    },
+    "clinic-front-tall": {
+      "src": "/images/photos/clinic-front-tall.jpg",
+      "width": 1200,
+      "height": 1500,
+      "alt": "Entrance steps and signboard of Andhra Hospitals Dental Care",
+      "status": "approved",
+      "objectPosition": "50% 35%"
+    },
+    "clinic-entrance": {
+      "src": "/images/photos/clinic-entrance.jpg",
+      "width": 1255,
+      "height": 1100,
+      "alt": "Glass entrance doors of the dental clinic with framed dental art inside",
+      "status": "approved"
+    },
+    "reception-desk": {
+      "src": "/images/photos/reception-desk.jpg",
+      "width": 1200,
+      "height": 1480,
+      "alt": "Wooden reception desk with the tooth logo on a sage green wall",
+      "status": "approved",
+      "objectPosition": "50% 35%"
+    },
+    "waiting-lounge": {
+      "src": "/images/photos/waiting-lounge.jpg",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Waiting lounge with a grey sofa, round wooden tables and framed dental line art",
+      "status": "approved"
+    },
+    "waiting-tooth-chart": {
+      "src": "/images/photos/waiting-tooth-chart.jpg",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Sofa in front of a frosted glass wall showing a numbered tooth chart and the team board",
+      "status": "approved",
+      "objectPosition": "50% 50%"
+    },
+    "tooth-chart-wall": {
+      "src": "/images/photos/tooth-chart-wall.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Wall chart of all 32 adult teeth with molars, premolars, canines and incisors labelled",
+      "status": "approved"
+    },
+    "waiting-library": {
+      "src": "/images/photos/waiting-library.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Waiting area with a sofa, dental art and a rack of patient information leaflets",
+      "status": "approved"
+    },
+    "waiting-coffee-table": {
+      "src": "/images/photos/waiting-coffee-table.jpg",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Waiting area with a lucky bamboo plant on a round wooden table",
+      "status": "approved"
+    },
+    "treatment-chair": {
+      "src": "/images/photos/treatment-chair.jpg",
+      "width": 1200,
+      "height": 1460,
+      "alt": "Dental chair with overhead light, chairside screen and instruments",
+      "status": "approved",
+      "objectPosition": "50% 45%"
+    },
+    "treatment-room-wide": {
+      "src": "/images/photos/treatment-room-wide.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Treatment room with a purple dental chair and monitor",
+      "status": "approved"
+    },
+    "treatment-room-side": {
+      "src": "/images/photos/treatment-room-side.jpg",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dentist stool and cabinet beside the dental chair",
+      "status": "approved"
+    },
+    "consultation-desk": {
+      "src": "/images/photos/consultation-desk.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Consultation room desk with a tooth model and the nameplate of Dr. K. Mounika, endodontist",
+      "status": "approved",
+      "objectPosition": "50% 55%"
+    },
+    "consultation-nameplate": {
+      "src": "/images/photos/consultation-nameplate.jpg",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Nameplate of Dr. K. Mounika, endodontist, on the consultation desk",
+      "status": "approved"
+    },
+    "xray-station": {
+      "src": "/images/photos/xray-station.jpg",
+      "width": 1200,
+      "height": 1300,
+      "alt": "Handheld dental X-ray unit on a cabinet beside a tooth chart",
+      "status": "approved"
+    },
+    "team-board": {
+      "src": "/images/photos/team-board.jpg",
+      "width": 721,
+      "height": 840,
+      "alt": "Clinic team board listing Dr. K. Mounika, Dr. P. Raja Satish, Dr. K. Jyothsna and Dr. N. Sushmitha",
+      "status": "approved"
+    },
+    "tooth-art": {
+      "src": "/images/photos/tooth-art.jpg",
+      "width": 1096,
+      "height": 1096,
+      "alt": "Wall art showing tiny dentists restoring a giant tooth",
+      "status": "approved"
+    },
+    "services-banner": {
+      "src": "/images/photos/services-banner.jpg",
+      "width": 1380,
+      "height": 575,
+      "alt": "Clinic banner showing braces, aligners, root canal, dental implants and extractions",
+      "status": "approved"
+    },
+    "og": {
+      "src": "/images/og.jpg",
+      "width": 1200,
+      "height": 630,
+      "alt": "Andhra Hospitals Dental Care: complete dental care under one roof",
+      "status": "approved"
+    }
+  }
+}

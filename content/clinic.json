@@ -1,0 +1,73 @@
+{
+  "_note": "Clinic identity and contact details. Every field carries its own status. 'approved' = read from the clinic's own signboard/photos (supplied 1 Dec 2026). A contact with status 'placeholder' is never turned into a link and is left out of Google structured data. THE ADDRESS IS NOT KNOWN YET: leave it as placeholder until the clinic confirms it, then fill every field and set status approved — titles, footer, contact page, map and structured data update themselves. Guide: docs/EDITING.md.",
+  "name": { "value": "Andhra Hospitals Dental Care", "status": "approved" },
+  "shortName": "Andhra Dental Care",
+  "slug": "andhra-hospitals-dental-care",
+  "tagline": { "value": "Your smile, our priority", "status": "approved" },
+  "description": {
+    "value": "Andhra Hospitals Dental Care offers complete dental care under one roof with four MDS specialists: root canal treatment, braces and aligners, dental implants, extractions and oral surgery, crowns, bridges and dentures.",
+    "status": "approved"
+  },
+  "address": {
+    "status": "placeholder",
+    "_note": "Not visible in any supplied photo. Never guess it. locality = area (e.g. Governorpet), city = town used in page titles, postalCode = 6 digits.",
+    "doorNumber": "",
+    "street": "",
+    "landmark": "",
+    "locality": "",
+    "city": "",
+    "district": "",
+    "region": "Andhra Pradesh",
+    "postalCode": "",
+    "country": "IN",
+    "countryName": "India"
+  },
+  "phone": {
+    "status": "approved",
+    "_note": "Printed on the clinic signboard: Ph 8886417272.",
+    "display": "+91 88864 17272",
+    "e164": "+918886417272"
+  },
+  "whatsapp": {
+    "status": "placeholder",
+    "_note": "Confirm that the signboard number is on WhatsApp (or give another number). Set status approved to switch on every WhatsApp button and the WhatsApp booking fallback.",
+    "display": "+91 88864 17272",
+    "e164": "+918886417272"
+  },
+  "email": { "status": "placeholder", "value": "email to be confirmed" },
+  "timezone": "Asia/Kolkata",
+  "hours": {
+    "_note": "Signboard: MON to SAT, 10:00 AM to 8:30 PM. Sunday is not printed, so it is shown as closed until the clinic says otherwise.",
+    "status": "approved",
+    "sessionsStatus": "approved",
+    "daysStatus": "approved",
+    "days": [
+      { "day": "monday", "sessions": [{ "opens": "10:00", "closes": "20:30" }] },
+      { "day": "tuesday", "sessions": [{ "opens": "10:00", "closes": "20:30" }] },
+      { "day": "wednesday", "sessions": [{ "opens": "10:00", "closes": "20:30" }] },
+      { "day": "thursday", "sessions": [{ "opens": "10:00", "closes": "20:30" }] },
+      { "day": "friday", "sessions": [{ "opens": "10:00", "closes": "20:30" }] },
+      { "day": "saturday", "sessions": [{ "opens": "10:00", "closes": "20:30" }] },
+      { "day": "sunday", "sessions": [] }
+    ]
+  },
+  "maps": {
+    "status": "placeholder",
+    "_note": "Paste the Google Maps share link, the embed URL and the pin {lat,lng} once the listing is confirmed. While empty, no map or directions button is shown (so nobody is sent to the wrong place).",
+    "query": "",
+    "shareUrl": "",
+    "embedUrl": "",
+    "geo": null,
+    "wayfinding": [
+      { "icon": "map-pin", "text": "Look for the large red and white 'Andhra Hospitals Dental Care' signboard with the sunburst logo." },
+      { "icon": "arrow-up-right", "text": "The entrance is the glass door beside the treatment banner, up a few steps from the road." },
+      { "icon": "phone", "text": "Not sure of the way? Call the clinic and the front desk will guide you." }
+    ]
+  },
+  "areaServed": { "status": "placeholder", "places": [] },
+  "googleReview": {
+    "status": "placeholder",
+    "_note": "Google 'write a review' link: https://search.google.com/local/writereview?placeid=<PLACE_ID> or https://g.page/r/<code>/review. The clinic's reception desk has a Google QR code: scan it and paste the link. Needed for the Review Booster (part of Clinic Complete).",
+    "writeReviewUrl": ""
+  }
+}

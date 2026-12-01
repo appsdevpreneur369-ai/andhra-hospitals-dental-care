@@ -1,0 +1,1078 @@
+{
+  "base": "http://localhost:3301",
+  "date": "2026-12-01T19:19:56.994Z",
+  "rows": [
+    {
+      "form": "mobile",
+      "path": "/",
+      "performance": 92,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "1.1 s",
+      "lcp": "3.3 s",
+      "cls": "0",
+      "tbt": "100 ms",
+      "si": "1.5 s",
+      "failing": [
+        "largest-contentful-paint (3.3 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/treatments",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "70 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/treatments/root-canal-treatment",
+      "performance": 94,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "130 ms",
+      "si": "1.0 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/treatments/braces",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "50 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/treatments/clear-aligners",
+      "performance": 91,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "3.0 s",
+      "cls": "0",
+      "tbt": "210 ms",
+      "si": "1.2 s",
+      "failing": [
+        "largest-contentful-paint (3.0 s)",
+        "total-blocking-time (210 ms)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/treatments/dental-implants",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "90 ms",
+      "si": "1.3 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/treatments/tooth-extraction",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "60 ms",
+      "si": "1.0 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/treatments/crowns-and-bridges",
+      "performance": 96,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.8 s",
+      "cls": "0",
+      "tbt": "60 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.8 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/treatments/dentures",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "60 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/treatments/teeth-whitening",
+      "performance": 93,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "170 ms",
+      "si": "1.2 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/treatments/check-ups-and-cleaning",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "60 ms",
+      "si": "1.1 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/doctors",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "60 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/doctors/dr-k-mounika",
+      "performance": 94,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.8 s",
+      "cls": "0",
+      "tbt": "160 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.8 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/doctors/dr-p-raja-satish",
+      "performance": 92,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "3.1 s",
+      "cls": "0",
+      "tbt": "160 ms",
+      "si": "1.0 s",
+      "failing": [
+        "largest-contentful-paint (3.1 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/doctors/dr-k-jyothsna",
+      "performance": 96,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 3,
+      "fcp": "0.9 s",
+      "lcp": "2.8 s",
+      "cls": "0",
+      "tbt": "80 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.8 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/doctors/dr-n-sushmitha",
+      "performance": 96,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.8 s",
+      "cls": "0",
+      "tbt": "50 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.8 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/book",
+      "performance": 90,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "3.2 s",
+      "cls": "0",
+      "tbt": "200 ms",
+      "si": "1.0 s",
+      "failing": [
+        "largest-contentful-paint (3.2 s)",
+        "total-blocking-time (200 ms)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/contact",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 2,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "60 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/tooth-chart",
+      "performance": 90,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "3.0 s",
+      "cls": "0",
+      "tbt": "250 ms",
+      "si": "1.1 s",
+      "failing": [
+        "largest-contentful-paint (3.0 s)",
+        "total-blocking-time (250 ms)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/about",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "3.0 s",
+      "cls": "0",
+      "tbt": "40 ms",
+      "si": "1.2 s",
+      "failing": [
+        "largest-contentful-paint (3.0 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/gallery",
+      "performance": 91,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "3.5 s",
+      "cls": "0",
+      "tbt": "50 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (3.5 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/patient-education",
+      "performance": 91,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "3.5 s",
+      "cls": "0",
+      "tbt": "50 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (3.5 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/patient-education/after-tooth-extraction",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "50 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/patient-education/braces-or-clear-aligners",
+      "performance": 94,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "130 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/patient-education/do-i-need-a-root-canal",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "70 ms",
+      "si": "1.2 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/patient-education/caring-for-crowns-and-bridges",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.8 s",
+      "cls": "0",
+      "tbt": "100 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.8 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/patient-education/replacing-a-missing-tooth",
+      "performance": 91,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "3.0 s",
+      "cls": "0",
+      "tbt": "210 ms",
+      "si": "1.3 s",
+      "failing": [
+        "largest-contentful-paint (3.0 s)",
+        "total-blocking-time (210 ms)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/patient-education/wisdom-tooth-pain",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "50 ms",
+      "si": "1.1 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/faqs",
+      "performance": 93,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.9 s",
+      "cls": "0",
+      "tbt": "180 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.9 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/emergency",
+      "performance": 94,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.7 s",
+      "cls": "0",
+      "tbt": "160 ms",
+      "si": "1.1 s",
+      "failing": [
+        "largest-contentful-paint (2.7 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/privacy",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.8 s",
+      "cls": "0",
+      "tbt": "130 ms",
+      "si": "1.0 s",
+      "failing": [
+        "largest-contentful-paint (2.8 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/terms",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.7 s",
+      "cls": "0",
+      "tbt": "110 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.7 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/disclaimer",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.7 s",
+      "cls": "0",
+      "tbt": "130 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.7 s)"
+      ]
+    },
+    {
+      "form": "mobile",
+      "path": "/cookies",
+      "performance": 95,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.9 s",
+      "lcp": "2.7 s",
+      "cls": "0",
+      "tbt": "130 ms",
+      "si": "0.9 s",
+      "failing": [
+        "largest-contentful-paint (2.7 s)"
+      ]
+    },
+    {
+      "form": "desktop",
+      "path": "/",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.5 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/treatments",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.4 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/treatments/root-canal-treatment",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.6 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/treatments/braces",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.5 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/treatments/clear-aligners",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.4 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/treatments/dental-implants",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.5 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/treatments/tooth-extraction",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.5 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/treatments/crowns-and-bridges",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.5 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/treatments/dentures",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.4 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/treatments/teeth-whitening",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.4 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/treatments/check-ups-and-cleaning",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/doctors",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.4 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/doctors/dr-k-mounika",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/doctors/dr-p-raja-satish",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.4 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/doctors/dr-k-jyothsna",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/doctors/dr-n-sushmitha",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/book",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.4 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/contact",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.5 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/tooth-chart",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.4 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/about",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.4 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/gallery",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/patient-education",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/patient-education/after-tooth-extraction",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/patient-education/braces-or-clear-aligners",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/patient-education/do-i-need-a-root-canal",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/patient-education/caring-for-crowns-and-bridges",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/patient-education/replacing-a-missing-tooth",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/patient-education/wisdom-tooth-pain",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.6 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.3 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/faqs",
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "runs": 1,
+      "fcp": "0.3 s",
+      "lcp": "0.7 s",
+      "cls": "0.001",
+      "tbt": "0 ms",
+      "si": "0.6 s",
+      "failing": []
+    },
+    {
+      "form": "desktop",
+      "path": "/emergency",
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0,
+      "failing": [
+        "run failed"
+      ]
+    },
+    {
+      "form": "desktop",
+      "path": "/privacy",
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0,
+      "failing": [
+        "run failed"
+      ]
+    },
+    {
+      "form": "desktop",
+      "path": "/terms",
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0,
+      "failing": [
+        "run failed"
+      ]
+    },
+    {
+      "form": "desktop",
+      "path": "/disclaimer",
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0,
+      "failing": [
+        "run failed"
+      ]
+    },
+    {
+      "form": "desktop",
+      "path": "/cookies",
+      "performance": 0,
+      "accessibility": 0,
+      "bestPractices": 0,
+      "seo": 0,
+      "failing": [
+        "run failed"
+      ]
+    }
+  ]
+}

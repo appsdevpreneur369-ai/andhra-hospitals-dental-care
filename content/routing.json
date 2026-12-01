@@ -1,0 +1,15 @@
+{
+  "_note": "'What is bothering you?' chips (home page, tooth finder and the first step of booking). Each concern routes to the specialist whose field it is and links to a treatment page.",
+  "status": "placeholder",
+  "problems": [
+    { "id": "toothache", "label": "Toothache or pain with hot and cold", "icon": "zap", "doctors": ["mounika"], "category": "root-canal-treatment" },
+    { "id": "broken-tooth", "label": "A broken or badly decayed tooth", "icon": "circle-alert", "doctors": ["mounika", "sushmitha"], "category": "root-canal-treatment" },
+    { "id": "crooked-teeth", "label": "Crooked, crowded or gapped teeth", "icon": "braces", "doctors": ["jyothsna"], "category": "braces" },
+    { "id": "invisible-straightening", "label": "I want clear aligners", "icon": "aligner", "doctors": ["jyothsna"], "category": "clear-aligners" },
+    { "id": "missing-teeth", "label": "I want to replace a missing tooth", "icon": "implant", "doctors": ["sushmitha", "rajasatish"], "category": "dental-implants" },
+    { "id": "wisdom-tooth", "label": "Pain behind my last tooth", "icon": "surgery", "doctors": ["rajasatish"], "category": "tooth-extraction" },
+    { "id": "loose-denture", "label": "Loose or uncomfortable denture", "icon": "denture", "doctors": ["sushmitha"], "category": "dentures" },
+    { "id": "stained-teeth", "label": "Stained or dull teeth", "icon": "sparkles", "doctors": ["mounika"], "category": "teeth-whitening" },
+    { "id": "check-up", "label": "Routine check-up or cleaning", "icon": "shield-check", "doctors": ["mounika"], "category": "check-ups-and-cleaning" }
+  ]
+}

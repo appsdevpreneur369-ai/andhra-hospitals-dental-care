@@ -1,0 +1,17 @@
+{
+  "_note": "General questions (/faqs). 'home: true' also shows the question on the home page. {{tokens}} are filled from content (src/lib/vars.ts).",
+  "status": "placeholder",
+  "items": [
+    { "q": "What are the clinic timings?", "a": "We see patients {{hoursSummary}}. In an emergency outside these hours, go to the nearest hospital.", "home": true },
+    { "q": "Which specialists work at Andhra Hospitals Dental Care?", "a": "Four dentists with MDS degrees: an endodontist for root canals, an oral and maxillofacial surgeon for extractions and surgery, an orthodontist for braces and aligners, and a prosthodontist for crowns, bridges and dentures.", "home": true },
+    { "q": "How do I book an appointment?", "a": "Use the Book appointment button on any page, or call {{phone}} during clinic hours. Choose your concern and we match it to the right specialist.", "home": true },
+    { "q": "How do I find the clinic?", "a": "{{findUs}}", "home": true },
+    { "q": "Will I know the cost before treatment?", "a": "Yes. Once you have been examined, each option is laid out with its price and expected sittings so you can choose first.", "home": true },
+    { "q": "I am not sure which specialist I need. What should I do?", "a": "Pick 'Not sure' when booking. A dentist examines you first and refers you to the right specialist within the clinic." },
+    { "q": "Do you treat children?", "a": "Yes, children are welcome for check-ups, cleaning and early orthodontic advice. Mention your child's age when you book." },
+    { "q": "I am nervous about dental treatment. Can you help?", "a": "Please say so when you book. Each step is explained first, you can agree a signal to pause, and local anaesthetic is used for treatment that could hurt." },
+    { "q": "What should I bring to my first visit?", "a": "Bring the names of any medicines you take, past dental films or reports if you have them, and the phone used for booking." },
+    { "q": "How do I reschedule or cancel?", "a": "Call the clinic, or sign in to your patient account. Telling us early lets someone else use the slot." },
+    { "q": "Will I get reminders and messages?", "a": "With your consent you receive a booking confirmation and a reminder, and after your visit a thank-you with an invitation to leave honest feedback on Google. You can opt out at any time." }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "header": [
+    { "label": "Home", "href": "/" },
+    { "label": "Treatments", "href": "/treatments" },
+    { "label": "Specialists", "href": "/doctors" },
+    { "label": "Tooth chart", "href": "/tooth-chart" },
+    { "label": "Gallery", "href": "/gallery" },
+    { "label": "About", "href": "/about" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "footer": [
+    {
+      "title": "Treatments",
+      "links": [
+        { "label": "Root canal treatment", "href": "/treatments/root-canal-treatment" },
+        { "label": "Braces", "href": "/treatments/braces" },
+        { "label": "Clear aligners", "href": "/treatments/clear-aligners" },
+        { "label": "Dental implants", "href": "/treatments/dental-implants" },
+        { "label": "Wisdom teeth", "href": "/treatments/tooth-extraction" },
+        { "label": "Crowns & bridges", "href": "/treatments/crowns-and-bridges" },
+        { "label": "All treatments", "href": "/treatments" }
+      ]
+    },
+    {
+      "title": "For patients",
+      "links": [
+        { "label": "Book an appointment", "href": "/book" },
+        { "label": "Health guides", "href": "/patient-education" },
+        { "label": "FAQs", "href": "/faqs" },
+        { "label": "Dental emergency", "href": "/emergency" },
+        { "label": "Patient sign in", "href": "@portal:login" },
+        { "label": "Register as a patient", "href": "@portal:register" },
+        { "label": "Staff login", "href": "@portal:staffLogin" }
+      ]
+    },
+    {
+      "title": "Clinic",
+      "links": [
+        { "label": "About us", "href": "/about" },
+        { "label": "Our specialists", "href": "/doctors" },
+        { "label": "Gallery", "href": "/gallery" },
+        { "label": "Contact & timings", "href": "/contact" },
+        { "label": "Privacy policy", "href": "/privacy" },
+        { "label": "Terms of use", "href": "/terms" },
+        { "label": "Medical disclaimer", "href": "/disclaimer" },
+        { "label": "Cookies", "href": "/cookies" }
+      ]
+    }
+  ]
+}

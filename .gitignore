@@ -1,0 +1,39 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next*/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# testing / QA output
+/coverage
+/qa/
+# Lighthouse HTML/JSON reports are large; only the summaries in docs/seo-reports are kept
+docs/seo-reports/**/*.html
+docs/seo-reports/**/*.report.json
+
+# env files (never commit secrets; .env.example is the documented template)
+.env*
+!.env.example
+
+# generated responsive image variants (rebuilt before every build)
+/public/images/opt/
+
+# ORIGINAL CLINIC PHOTOS: never committed. This repository is public and the originals show personal details
+# (certificate numbers and portraits, vehicle plates, payment QR codes). The cleaned versions used by the site are in
+# public/images/photos (made by `npm run photos`).
+/images/
+
+# logins, deployment identifiers and anything else private to this machine
+/credentials/
+*.local.md
+*.local.json
+
+# misc
+.DS_Store
+*.pem
+*.log
+logs/
+__pycache__/

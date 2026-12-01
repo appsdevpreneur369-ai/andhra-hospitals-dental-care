@@ -1,0 +1,99 @@
+{
+  "status": "approved",
+  "hero": {
+    "badge": "Complete dental care under one roof",
+    "titleLine1": "Your smile,",
+    "titleLine2": "our priority.",
+    "lead": "Four MDS specialists for root canals, braces and aligners, implants, extractions and crowns, in one clinic{{inCity}}. You see the dentist trained for your problem.",
+    "primaryCta": "Book appointment",
+    "images": { "main": "reception-desk", "side": "treatment-chair", "small": "tooth-art" },
+    "checks": ["4 MDS specialists", "Plan and fee before treatment", "Open till 8:30 PM"]
+  },
+  "stats": {
+    "_note": "Only verifiable facts: the team board, the signboard hours and the number of treatment pages. No patient counts, years or ratings without the clinic's word.",
+    "items": [
+      { "value": "{{doctorCountNum}}", "label": "MDS specialists", "sub": "Endodontics, surgery, orthodontics, prosthodontics", "icon": "users", "source": "team board" },
+      { "value": "{{categoryCountNum}}", "label": "Treatment areas", "sub": "From check-ups to implants", "icon": "sparkles", "source": "services.json" },
+      { "value": "6 days", "label": "Open every week", "sub": "Monday to Saturday", "icon": "calendar", "source": "signboard" },
+      { "value": "8:30 PM", "label": "Evening visits", "sub": "Come after work or college", "icon": "clock", "source": "signboard" }
+    ]
+  },
+  "concerns": {
+    "eyebrow": "Start here",
+    "title": "What is bothering you?",
+    "lead": "Pick the closest match. Booking opens with the right specialist already chosen."
+  },
+  "specialists": {
+    "eyebrow": "Our team",
+    "title": "One roof, {{doctorCountLower}} specialists",
+    "lead": "Dentistry has distinct specialities. Here each one has its own dentist, so your plan is made by someone trained for it."
+  },
+  "treatments": {
+    "eyebrow": "What we treat",
+    "title": "Everything your teeth may need",
+    "lead": "Open a treatment to see how it works, how many visits it usually takes and who will look after you."
+  },
+  "toothChart": {
+    "eyebrow": "From our waiting-room wall",
+    "title": "Tap the tooth that hurts",
+    "lead": "Every adult tooth has a number. Choose yours to learn what it does, what commonly goes wrong with it and which specialist can help.",
+    "linkLabel": "Open the full tooth chart"
+  },
+  "journeys": {
+    "eyebrow": "Know before you go",
+    "title": "Your treatment, step by step",
+    "lead": "No surprises: see the usual path before you sit in the chair.",
+    "tabs": ["root-canal-treatment", "braces", "clear-aligners", "dental-implants"]
+  },
+  "why": {
+    "eyebrow": "Why come to us",
+    "title": "Specialist skill without running around town",
+    "points": [
+      { "icon": "users", "title": "The right specialist", "text": "Root canal, surgery, braces and replacement teeth each have a dentist with an MDS in that area." },
+      { "icon": "clipboard-check", "title": "A plan you understand", "text": "Findings, options, visits and fees are explained before treatment begins." },
+      { "icon": "scan", "title": "Chairside imaging", "text": "A screen at the chair and a handheld X-ray unit help you see what the dentist sees." },
+      { "icon": "calendar-clock", "title": "Evening hours", "text": "Open {{hoursSummary}}." },
+      { "icon": "hand-heart", "title": "Gentle and unhurried", "text": "Local anaesthetic where needed, each step explained and a pause whenever you ask." },
+      { "icon": "message-circle", "title": "Reminders on your phone", "text": "Booking confirmation and visit reminder reach you without having to ask." }
+    ]
+  },
+  "afterVisit": {
+    "eyebrow": "Before and after your visit",
+    "title": "We stay in touch, so nothing slips",
+    "lead": "Your confirmation, your reminder and a short thank-you arrive on WhatsApp in the clinic's name.",
+    "note": "Example messages. Exact wording follows approved WhatsApp templates, and no medical details are sent.",
+    "messages": [
+      { "when": "When you book", "text": "Hi Ravi, your appointment with Dr. K. Mounika at Andhra Hospitals Dental Care is confirmed for Tue, 10:20 AM." },
+      { "when": "Before your visit", "text": "Reminder: you are seeing Dr. K. Mounika today at 10:20 AM. See you soon!" },
+      { "when": "After your visit", "text": "Hi Ravi, thank you for visiting Andhra Hospitals Dental Care. We hope you were comfortable." },
+      { "when": "The next day", "text": "Hi Ravi, would you share your honest feedback on Google? It helps other families choose their dentist." }
+    ],
+    "points": [
+      "Booking confirmation straight away",
+      "Reminder before your visit",
+      "Thank-you after treatment",
+      "Digital prescriptions in your patient account"
+    ]
+  },
+  "tour": {
+    "eyebrow": "Step inside",
+    "title": "See the clinic before you visit",
+    "lead": "Our own reception, waiting lounge and treatment room. Swipe through and tap to enlarge."
+  },
+  "education": {
+    "eyebrow": "Learn",
+    "title": "Good to know before your visit",
+    "lead": "Short answers to the questions patients ask most."
+  },
+  "faq": { "eyebrow": "Questions", "title": "Patients often ask" },
+  "visit": {
+    "eyebrow": "Visit us",
+    "title": "Timings and contact",
+    "lead": "Look for the red and white signboard. {{findUsShort}}"
+  },
+  "cta": {
+    "title": "A healthier smile starts with one visit.",
+    "lead": "Book online, or call the front desk if something hurts today.",
+    "button": "Book appointment"
+  }
+}

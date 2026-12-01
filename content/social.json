@@ -1,0 +1,9 @@
+{
+  "_note": "Social profiles. The reception desk has an Instagram QR code but its handle is too small to read in the photos. Paste each full URL (https://…); empty ones are hidden and left out of Google structured data.",
+  "status": "placeholder",
+  "links": [
+    { "platform": "instagram", "label": "Instagram", "url": "" },
+    { "platform": "facebook", "label": "Facebook", "url": "" },
+    { "platform": "youtube", "label": "YouTube", "url": "" }
+  ]
+}

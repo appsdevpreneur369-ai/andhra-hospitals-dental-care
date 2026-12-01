@@ -1,0 +1,328 @@
+{
+  "_note": "Treatment pages (URL /treatments/<slug>). 'approved' = the service is printed on the clinic's banner/signboard (braces, aligners, root canal, implants, extractions) or is the field of a doctor on the team board. 'placeholder' = shown on a waiting-room leaflet or typical for such a clinic but not yet confirmed (Draft badge on staging). Visit counts are typical ranges and always say 'usually'. Prices are never published.",
+  "priceNote": "Every mouth is different, so the fee is set after the examination. Your plan, expected sittings and charges are shared first, and work begins only when you agree.",
+  "categories": [
+    {
+      "slug": "root-canal-treatment",
+      "status": "approved",
+      "title": "Root Canal Treatment",
+      "shortTitle": "Root canal",
+      "icon": "root",
+      "image": "treatment-chair",
+      "doctors": ["mounika"],
+      "tagline": "Keep your own tooth, without the toothache.",
+      "short": "Infected or badly decayed teeth treated by an endodontist, so the tooth can stay in your mouth.",
+      "intro": [
+        "Inside every tooth is a soft tissue called the pulp. When deep decay, a crack or a blow lets germs reach it, it becomes inflamed: the usual signs are a throbbing ache, pain that lingers after something hot or cold, or a tender swelling on the gum.",
+        "Root canal treatment removes that tissue, cleans and shapes the narrow canals inside the roots and seals them. The tooth stays where it is and, once rebuilt, usually chews like before. At this clinic the work is led by an endodontist, whose postgraduate training is in exactly this procedure."
+      ],
+      "steps": [
+        { "title": "Test and X-ray", "text": "The tooth is checked and X-rayed to confirm that the pulp is the source of the pain and to see the shape of the roots." },
+        { "title": "Numb and clean", "text": "The area is numbed with local anaesthetic. The inflamed tissue is removed and the canals are cleaned and shaped." },
+        { "title": "Seal", "text": "The dry, clean canals are filled and sealed, over one or more sittings depending on the infection." },
+        { "title": "Rebuild", "text": "A filling or crown restores strength. Back teeth usually need a crown so they do not fracture." }
+      ],
+      "subTreatments": [
+        { "slug": "root-canal", "title": "Root canal treatment", "summary": "Removes inflamed or infected pulp and seals the canals so the tooth can be kept.", "visits": "Usually 1–3 visits" },
+        { "slug": "retreatment", "title": "Repeat root canal", "summary": "Treats the canals a second time when an old root filling starts to trouble you.", "visits": "Usually 2–3 visits" },
+        { "slug": "fillings", "title": "Tooth-coloured fillings", "summary": "Repairs decay before it reaches the pulp, in a shade that blends with the tooth.", "visits": "Usually 1 visit" },
+        { "slug": "post-core", "title": "Rebuilding a broken tooth", "summary": "A post and core gives a badly broken tooth something to hold its crown.", "visits": "Usually 1–2 visits" }
+      ],
+      "faqs": [
+        { "q": "Is root canal treatment painful?", "a": "The tooth and gum are numbed first, so the usual feeling during treatment is pressure and vibration. Some tenderness for a few days afterwards is normal and settles." },
+        { "q": "How many sittings will I need?", "a": "It depends on the tooth and how far the infection has spread. Many teeth are finished in one to three visits; you are told the likely number after the X-ray." },
+        { "q": "Do I really need a crown afterwards?", "a": "A root-treated back tooth is more brittle and takes heavy chewing force, so a crown is usually advised. Front teeth with little damage may only need a filling." },
+        { "q": "Can I just have the tooth removed instead?", "a": "Removal is possible, but the gap then affects chewing and may let neighbouring teeth drift. Keeping a restorable tooth is usually simpler than replacing it." }
+      ],
+      "seo": {
+        "title": "Root Canal Treatment{{inCity}}",
+        "description": "Root canal treatment by an MDS endodontist at Andhra Hospitals Dental Care{{inCity}}. Learn the steps, sittings and aftercare, and book online."
+      }
+    },
+    {
+      "slug": "braces",
+      "status": "approved",
+      "title": "Braces",
+      "shortTitle": "Braces",
+      "icon": "braces",
+      "image": "services-banner",
+      "doctors": ["jyothsna"],
+      "tagline": "Straighten, align and balance your bite.",
+      "short": "Metal and ceramic braces planned and adjusted by an orthodontist, for teenagers and adults.",
+      "intro": [
+        "Braces are small brackets bonded to the teeth and joined by a wire. Gentle, steady pressure from that wire moves teeth into better positions over a period of months, which straightens the smile and can improve how the teeth meet.",
+        "They suit a wide range of problems, including crowding, gaps, forward front teeth and bite irregularities. Because they stay on the teeth, they work all day without relying on you to wear anything. An orthodontist plans the movement and reviews it at regular visits."
+      ],
+      "steps": [
+        { "title": "Orthodontic assessment", "text": "Teeth, bite and face are examined, with photographs and X-rays where needed." },
+        { "title": "Plan and choice", "text": "You compare metal and ceramic options, the expected duration and the fee." },
+        { "title": "Fitting", "text": "Brackets are bonded and the first wire placed. Nothing is drilled to fit braces." },
+        { "title": "Reviews and retainers", "text": "Regular adjustments move the teeth; a retainer afterwards holds the result." }
+      ],
+      "subTreatments": [
+        { "slug": "metal-braces", "title": "Metal braces", "summary": "Strong, dependable stainless-steel brackets that handle simple and complex cases.", "visits": "Reviews usually every 4–6 weeks" },
+        { "slug": "ceramic-braces", "title": "Ceramic braces", "summary": "Tooth-coloured brackets that are less noticeable than metal ones.", "visits": "Reviews usually every 4–6 weeks" },
+        { "slug": "interceptive", "title": "Early treatment for children", "summary": "Checks on the growing bite, and simple appliances where timing matters.", "visits": "Planned after assessment" },
+        { "slug": "retainers", "title": "Retainers", "summary": "Fixed or removable retainers keep teeth from drifting back after braces.", "visits": "Usually a fitting plus reviews" }
+      ],
+      "faqs": [
+        { "q": "What is the right age for braces?", "a": "Many people start between about 11 and 15, when most adult teeth are through, but healthy teeth and gums can be moved at any adult age. An early check around age seven helps spot problems in time." },
+        { "q": "How long does treatment take?", "a": "Commonly between one and two years, depending on how far the teeth need to move. The orthodontist gives an estimate after the assessment." },
+        { "q": "Will braces hurt?", "a": "Teeth usually feel sore for a few days after fitting and after some adjustments. Soft food and the wax we provide for rubbing spots help." },
+        { "q": "What should I avoid eating?", "a": "Hard, sticky and chewy foods can break brackets or bend wires. Cut firm fruit into pieces and skip toffees, ice cubes and hard nuts." }
+      ],
+      "seo": {
+        "title": "Braces & Orthodontist{{inCity}}",
+        "description": "Metal and ceramic braces planned by an MDS orthodontist at Andhra Hospitals Dental Care{{inCity}}. Ages, duration, reviews and care explained."
+      }
+    },
+    {
+      "slug": "clear-aligners",
+      "status": "approved",
+      "title": "Clear Aligners",
+      "shortTitle": "Aligners",
+      "icon": "aligner",
+      "image": "services-banner",
+      "doctors": ["jyothsna"],
+      "tagline": "Straighter teeth with trays few people notice.",
+      "short": "Nearly invisible, removable trays that move teeth step by step, planned by an orthodontist.",
+      "intro": [
+        "Clear aligners are thin transparent trays made to fit your teeth. Each set in the series is slightly different from the last, so wearing them in order moves the teeth gradually towards the planned position.",
+        "You take them out to eat and to brush, which many adults and college students prefer. They only work while they are in your mouth, so they suit people who will wear them for most of the day. An orthodontist first checks whether your case is suitable."
+      ],
+      "steps": [
+        { "title": "Suitability check", "text": "The orthodontist examines your bite and says whether aligners, or braces, will serve you better." },
+        { "title": "Records and planning", "text": "Impressions or scans are taken and the tooth movements are planned tray by tray." },
+        { "title": "Wear and change", "text": "Trays are usually worn 20–22 hours a day and changed on the schedule you are given." },
+        { "title": "Hold the result", "text": "A retainer keeps the teeth in place once the series is complete." }
+      ],
+      "subTreatments": [
+        { "slug": "aligner-treatment", "title": "Clear aligner treatment", "summary": "A planned series of removable transparent trays for mild to moderate alignment problems.", "visits": "Reviews usually every 6–8 weeks" },
+        { "slug": "gap-closure", "title": "Small gaps and relapse", "summary": "Closes minor spaces, or corrects teeth that moved after earlier braces.", "visits": "Planned after assessment" },
+        { "slug": "clear-retainers", "title": "Clear retainers", "summary": "Transparent retainers that hold teeth steady after any orthodontic treatment.", "visits": "Usually a fitting plus reviews" }
+      ],
+      "faqs": [
+        { "q": "Are aligners as good as braces?", "a": "For many mild and moderate cases they work very well. Some complex movements are more predictable with braces, which is why the assessment comes first." },
+        { "q": "Can I eat with aligners in?", "a": "Take them out for meals and for any drink other than plain water, then brush or rinse before putting them back." },
+        { "q": "How do I clean them?", "a": "Rinse them when you remove them and brush them gently with a soft brush and cool water. Hot water can warp the plastic." },
+        { "q": "What if I lose a tray?", "a": "Call the clinic. You may be asked to move to the next tray or return to the previous one until a replacement is ready." }
+      ],
+      "seo": {
+        "title": "Clear Aligners{{inCity}}",
+        "description": "Clear aligners planned by an MDS orthodontist at Andhra Hospitals Dental Care{{inCity}}: who they suit, daily wear, cleaning and booking."
+      }
+    },
+    {
+      "slug": "dental-implants",
+      "status": "approved",
+      "title": "Dental Implants",
+      "shortTitle": "Implants",
+      "icon": "implant",
+      "image": "treatment-room-wide",
+      "doctors": ["rajasatish", "sushmitha"],
+      "tagline": "A fixed replacement that stands on its own root.",
+      "short": "Missing teeth replaced with implants, placed by an oral surgeon and completed by a prosthodontist.",
+      "intro": [
+        "A dental implant is a small titanium post set into the jawbone where a tooth is missing. Over the following weeks the bone grows closely around it, and it then carries a crown, a bridge or a denture much as a natural root would.",
+        "Because it does not lean on the neighbouring teeth, those teeth do not have to be trimmed. Here two specialists share the work: an oral and maxillofacial surgeon places the implant, and a prosthodontist designs the tooth that goes on top."
+      ],
+      "steps": [
+        { "title": "Assessment", "text": "Bone, gums, bite and general health are checked, with X-rays or a 3D scan where needed." },
+        { "title": "Placement", "text": "The implant is placed under local anaesthetic, usually in a single visit." },
+        { "title": "Healing", "text": "The bone is given time, commonly a few months, to hold the implant firmly." },
+        { "title": "New tooth", "text": "A crown, bridge or denture is made to match and fitted onto the implant." }
+      ],
+      "subTreatments": [
+        { "slug": "single-implant", "title": "Single tooth implant", "summary": "One implant and crown to fill a single gap without touching the teeth beside it.", "visits": "Usually 3–4 visits over a few months" },
+        { "slug": "multiple-implants", "title": "Several missing teeth", "summary": "Implants spaced along the gap support a fixed bridge.", "visits": "Planned after assessment" },
+        { "slug": "implant-denture", "title": "Implant-supported denture", "summary": "Implants help a full denture stay put while you eat and speak.", "visits": "Planned after assessment" }
+      ],
+      "faqs": [
+        { "q": "Am I suitable for an implant?", "a": "Most healthy adults with enough bone are. Diabetes, smoking, gum disease and some medicines affect healing, so tell us about them at the assessment." },
+        { "q": "Does placing an implant hurt?", "a": "The area is numbed, so you should not feel pain during placement. Mild soreness and swelling for a few days is usual." },
+        { "q": "How long does an implant last?", "a": "With daily cleaning and regular check-ups implants can serve for many years. Gum disease around an implant is the main thing to guard against." },
+        { "q": "Why does it take several months?", "a": "The implant has to fuse with living bone before it can safely take the load of chewing. A temporary tooth can often cover the gap meanwhile." }
+      ],
+      "seo": {
+        "title": "Dental Implants{{inCity}}",
+        "description": "Dental implants by an oral surgeon and a prosthodontist at Andhra Hospitals Dental Care{{inCity}}. Suitability, healing time and steps explained."
+      }
+    },
+    {
+      "slug": "tooth-extraction",
+      "status": "approved",
+      "title": "Extractions & Wisdom Teeth",
+      "shortTitle": "Extractions",
+      "icon": "surgery",
+      "image": "treatment-room-side",
+      "doctors": ["rajasatish"],
+      "tagline": "Careful removal, with a surgeon for the hard cases.",
+      "short": "Simple and surgical extractions, including impacted wisdom teeth, by an oral and maxillofacial surgeon.",
+      "intro": [
+        "Keeping your own tooth is the first choice, but some teeth are too broken, loose or infected to save, and some wisdom teeth never come through properly. Removing them stops repeated pain and protects the teeth next door.",
+        "An oral and maxillofacial surgeon handles surgical cases here. Your medical history and medicines are reviewed first, the area is numbed, and you are given written instructions for the days that follow."
+      ],
+      "steps": [
+        { "title": "Examine and X-ray", "text": "The position of the roots and nearby nerves is checked before anything is planned." },
+        { "title": "Numb the area", "text": "Local anaesthetic is given and tested before treatment begins." },
+        { "title": "Remove the tooth", "text": "The tooth is eased out; impacted teeth may need a small opening in the gum and a stitch." },
+        { "title": "Aftercare", "text": "You leave with advice on bleeding, food, medicines and when to return." }
+      ],
+      "subTreatments": [
+        { "slug": "simple-extraction", "title": "Tooth extraction", "summary": "Removal of a tooth that is visible and cannot be restored.", "visits": "Usually 1 visit" },
+        { "slug": "wisdom-tooth", "title": "Wisdom tooth removal", "summary": "Removal of an impacted or repeatedly infected third molar.", "visits": "Usually 1 visit plus a review" },
+        { "slug": "minor-oral-surgery", "title": "Minor oral surgery", "summary": "Small procedures on the gums, lips, tongue or jaw bone.", "visits": "Usually 1 visit plus a review" }
+      ],
+      "faqs": [
+        { "q": "Do all wisdom teeth need to come out?", "a": "No. A wisdom tooth that has come through straight, can be cleaned and causes no trouble can usually stay. Removal is advised for repeated infection, decay or harm to the next tooth." },
+        { "q": "What if I take blood thinners?", "a": "Tell us before the appointment and do not stop any medicine on your own. The surgeon may speak to your doctor about timing." },
+        { "q": "When can I eat?", "a": "Once the numbness has worn off, start with cool, soft food and chew on the other side. Avoid straws, smoking and vigorous rinsing on the first day." },
+        { "q": "What is a dry socket?", "a": "It is a painful delay in healing when the clot is lost, usually a few days after removal. Call the clinic; it can be dressed to ease the pain." }
+      ],
+      "seo": {
+        "title": "Wisdom Tooth Removal{{inCity}}",
+        "description": "Tooth extraction and wisdom tooth surgery by an oral and maxillofacial surgeon at Andhra Hospitals Dental Care{{inCity}}. Steps and aftercare."
+      }
+    },
+    {
+      "slug": "crowns-and-bridges",
+      "status": "approved",
+      "title": "Crowns & Bridges",
+      "shortTitle": "Crowns & bridges",
+      "icon": "crown",
+      "image": "consultation-desk",
+      "doctors": ["sushmitha"],
+      "tagline": "Strength for weak teeth, and gaps closed for good.",
+      "short": "Custom crowns for damaged teeth and fixed bridges for missing ones, designed by a prosthodontist.",
+      "intro": [
+        "A crown fits over an entire tooth. It restores form and bite strength to teeth weakened by cracks, heavy fillings, decay or root treatment. A bridge uses crowns on the teeth either side of a gap to carry a replacement tooth between them.",
+        "Both are fixed: you clean them like natural teeth and do not take them out. A prosthodontist chooses the material with you, matches the shade and checks the bite before cementing."
+      ],
+      "steps": [
+        { "title": "Plan", "text": "The supporting teeth and gums are checked and materials and shade are discussed." },
+        { "title": "Prepare", "text": "The tooth is shaped under local anaesthetic and an impression or scan is taken." },
+        { "title": "Temporary", "text": "A temporary cap protects the tooth while the final one is made." },
+        { "title": "Fit", "text": "Colour, contact and bite are verified, then the crown or bridge is cemented." }
+      ],
+      "subTreatments": [
+        { "slug": "ceramic-crown", "title": "Tooth-coloured crowns", "summary": "Ceramic or zirconia crowns that look natural, for front or back teeth.", "visits": "Usually 2 visits" },
+        { "slug": "metal-ceramic", "title": "Metal-ceramic crowns", "summary": "A metal base with a porcelain surface, a long-established option.", "visits": "Usually 2 visits" },
+        { "slug": "bridge", "title": "Fixed bridge", "summary": "Replaces one or more missing teeth using the neighbouring teeth for support.", "visits": "Usually 2–3 visits" }
+      ],
+      "faqs": [
+        { "q": "Which crown material is best?", "a": "It depends on the tooth, your bite and how much appearance matters there. The prosthodontist explains the strengths and the fee of each option." },
+        { "q": "Can a crowned tooth still decay?", "a": "Yes, at the edge where the crown meets the tooth. Brushing and cleaning between the teeth protect that line." },
+        { "q": "Bridge or implant?", "a": "A bridge is quicker and avoids surgery but needs the neighbouring teeth to be trimmed. An implant stands alone but takes longer and needs enough bone." }
+      ],
+      "seo": {
+        "title": "Dental Crowns & Bridges{{inCity}}",
+        "description": "Tooth-coloured crowns and fixed bridges designed by an MDS prosthodontist at Andhra Hospitals Dental Care{{inCity}}. Materials, visits and care."
+      }
+    },
+    {
+      "slug": "dentures",
+      "status": "placeholder",
+      "title": "Dentures",
+      "shortTitle": "Dentures",
+      "icon": "denture",
+      "image": "waiting-library",
+      "doctors": ["sushmitha"],
+      "tagline": "Eat, speak and smile with confidence again.",
+      "short": "Complete and partial dentures made to fit comfortably, with adjustments until they settle.",
+      "intro": [
+        "Dentures are removable replacement teeth. A partial denture fills several gaps while your remaining teeth stay; a complete denture replaces every tooth in the upper or lower jaw.",
+        "A good fit comes from careful records and from follow-up. A prosthodontist takes impressions, tries the teeth in wax so you can see them, and adjusts any sore spots after delivery."
+      ],
+      "steps": [
+        { "title": "Assessment", "text": "Gums, ridges and any remaining teeth are examined." },
+        { "title": "Impressions and bite", "text": "Moulds and bite records set the size and position of the teeth." },
+        { "title": "Wax trial", "text": "You see the arrangement and suggest changes before it is finished." },
+        { "title": "Delivery and adjustment", "text": "The denture is fitted and refined at follow-up visits." }
+      ],
+      "subTreatments": [
+        { "slug": "complete-denture", "title": "Complete dentures", "summary": "Replaces all the teeth of one or both jaws.", "visits": "Usually 4–5 visits" },
+        { "slug": "partial-denture", "title": "Partial dentures", "summary": "Fills several gaps and clasps onto remaining teeth.", "visits": "Usually 3–4 visits" },
+        { "slug": "reline-repair", "title": "Relining and repair", "summary": "Restores the fit of a loose denture, or mends a broken one.", "visits": "Usually 1–2 visits" }
+      ],
+      "faqs": [
+        { "q": "How long until I am used to dentures?", "a": "Most people need a few weeks. Start with soft food cut small, chew on both sides and return for adjustment if anywhere rubs." },
+        { "q": "Should I sleep with them in?", "a": "It is usually advised to remove them at night so the gums can rest. Clean them and keep them in water." },
+        { "q": "My old denture has become loose. Why?", "a": "The jaw ridge slowly changes shape after teeth are lost. A reline or a new denture restores the fit." }
+      ],
+      "seo": {
+        "title": "Dentures{{inCity}}",
+        "description": "Complete and partial dentures fitted by an MDS prosthodontist at Andhra Hospitals Dental Care{{inCity}}. Fitting steps, adjustment and care."
+      }
+    },
+    {
+      "slug": "teeth-whitening",
+      "status": "placeholder",
+      "title": "Teeth Whitening",
+      "shortTitle": "Whitening",
+      "icon": "sparkles",
+      "image": "tooth-art",
+      "doctors": ["mounika"],
+      "tagline": "A brighter shade, after a proper check.",
+      "short": "Professional whitening for stained teeth, after an examination to make sure it is right for you.",
+      "intro": [
+        "Teeth darken with tea, coffee, tobacco and age. Professional whitening lightens the natural tooth shade using a peroxide gel applied under a dentist's supervision, with the gums protected.",
+        "It is not suitable for everyone, and it does not change the colour of crowns or fillings. A check-up and cleaning come first, so that decay or gum problems are dealt with before any gel touches the teeth."
+      ],
+      "steps": [
+        { "title": "Check and clean", "text": "Surface stains are removed and the teeth and gums are examined." },
+        { "title": "Shade record", "text": "Your starting colour is noted so the change can be judged fairly." },
+        { "title": "Whitening", "text": "The gel is applied in the clinic, or trays are provided for supervised use at home." },
+        { "title": "Aftercare", "text": "Advice on sensitivity and on foods that stain keeps the result longer." }
+      ],
+      "subTreatments": [
+        { "slug": "in-clinic-whitening", "title": "In-clinic whitening", "summary": "Whitening carried out at the chair under direct supervision.", "visits": "Usually 1–2 visits" },
+        { "slug": "home-whitening", "title": "Supervised home whitening", "summary": "Custom trays and gel to use at home on the dentist's instructions.", "visits": "Usually 2 visits plus home use" },
+        { "slug": "stain-removal", "title": "Cleaning and stain removal", "summary": "Removes tartar and surface stains from daily habits.", "visits": "Usually 1 visit" }
+      ],
+      "faqs": [
+        { "q": "Will whitening damage my teeth?", "a": "Used correctly and under supervision it is considered safe for healthy teeth. Temporary sensitivity is the most common effect." },
+        { "q": "How long does the result last?", "a": "It varies with diet and habits, often many months. Cutting down tobacco, tea and coffee helps it last." },
+        { "q": "Who should not whiten?", "a": "It is usually postponed during pregnancy and breastfeeding, in children, and while there is untreated decay or gum disease." }
+      ],
+      "seo": {
+        "title": "Teeth Whitening{{inCity}}",
+        "description": "Supervised teeth whitening at Andhra Hospitals Dental Care{{inCity}}: who it suits, in-clinic and home options, sensitivity and aftercare."
+      }
+    },
+    {
+      "slug": "check-ups-and-cleaning",
+      "status": "placeholder",
+      "title": "Check-ups, Cleaning & Children's Visits",
+      "shortTitle": "Check-ups",
+      "icon": "shield-check",
+      "image": "waiting-coffee-table",
+      "doctors": ["mounika"],
+      "tagline": "Small problems found early stay small.",
+      "short": "Routine examinations, scaling, fluoride and gentle first visits for children.",
+      "intro": [
+        "Most dental problems start silently. A routine check-up finds early decay, gum inflammation and cracked fillings while they are still simple and inexpensive to treat.",
+        "A visit usually includes an examination, advice on brushing and cleaning between teeth and, when tartar has built up, scaling. Children are welcome: first visits are short, explained in simple words and unhurried."
+      ],
+      "steps": [
+        { "title": "Talk", "text": "Any pain, medicines and health conditions are noted." },
+        { "title": "Examine", "text": "Teeth, gums and soft tissues are checked, with X-rays only when useful." },
+        { "title": "Clean", "text": "Tartar and stains are removed and the teeth are polished." },
+        { "title": "Plan", "text": "You hear what was found and when to come back." }
+      ],
+      "subTreatments": [
+        { "slug": "check-up", "title": "Dental check-up", "summary": "Teeth, gums and soft tissues examined, followed by practical advice.", "visits": "Usually 1 visit" },
+        { "slug": "scaling", "title": "Scaling and polishing", "summary": "Clears the hardened deposits that brushing cannot remove.", "visits": "Usually 1 visit" },
+        { "slug": "children", "title": "Children's dental visits", "summary": "Friendly checks, fluoride advice and sealing of deep grooves.", "visits": "Usually 1 visit" }
+      ],
+      "faqs": [
+        { "q": "How often should I have a check-up?", "a": "Every six to twelve months suits most people. Gum disease, diabetes or tobacco use may call for more frequent visits." },
+        { "q": "Does scaling loosen teeth or widen gaps?", "a": "No. It removes tartar that was filling the spaces and irritating the gums. Gaps that appear were hidden by the deposit." },
+        { "q": "When should a child first see a dentist?", "a": "Around the first birthday, or within six months of the first tooth appearing." }
+      ],
+      "seo": {
+        "title": "Dental Check-up & Cleaning{{inCity}}",
+        "description": "Dental check-ups, scaling and children's visits at Andhra Hospitals Dental Care{{inCity}}. What happens, how often to come and online booking."
+      }
+    }
+  ]
+}

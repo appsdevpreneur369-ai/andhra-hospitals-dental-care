@@ -1,0 +1,6 @@
+{
+  "_note": "ClinicFlow247 plan: Clinic Complete (website + online booking with WhatsApp reminders + Google Review Booster). src/lib/plan-matrix.mjs decides what the website may promise. volumeBand = SMALL (up to 100 appointments a month) | GROWING (101-300) | BUSY (301-600); placeholder until the account owner confirms it. branded = the ₹500/month white-label add-on (removes 'Powered by ClinicFlow247').",
+  "plan": "clinic_complete",
+  "volumeBand": "SMALL",
+  "branded": false
+}

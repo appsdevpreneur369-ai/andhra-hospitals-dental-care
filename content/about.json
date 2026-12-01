@@ -1,0 +1,37 @@
+{
+  "status": "placeholder",
+  "headerImage": "clinic-front",
+  "story": {
+    "title": "A whole dental team behind one door",
+    "paragraphs": [
+      "A toothache, a crooked bite and a missing tooth are very different problems. Andhra Hospitals Dental Care brings the dentists trained for each of them into one clinic, so you are not sent across town between appointments.",
+      "Our team board names four specialists: an endodontist, an oral and maxillofacial surgeon, an orthodontist and a prosthodontist. When a treatment needs two of them, such as an implant and the tooth on top of it, they plan it together.",
+      "We keep the process simple: listen first, examine carefully, explain in plain language and put the plan and fee in front of you. Treatment starts when you are ready."
+    ],
+    "image": "waiting-tooth-chart"
+  },
+  "values": {
+    "title": "How we look after you",
+    "items": [
+      { "icon": "message-circle", "title": "Explain, then treat", "text": "You hear what was found and what your choices are before anything starts." },
+      { "icon": "shield-check", "title": "Hygiene routine", "text": "Reusable instruments go through sterilisation before the next patient, and disposables are thrown away." },
+      { "icon": "hand-heart", "title": "Comfort first", "text": "Local anaesthetic where it is needed, unhurried visits and time for questions." },
+      { "icon": "clipboard-check", "title": "Records you can see", "text": "Appointments and digital prescriptions are kept in your own patient account on ClinicFlow247." }
+    ]
+  },
+  "visit": {
+    "eyebrow": "What to expect",
+    "title": "Your first visit",
+    "steps": [
+      { "title": "Book or call", "text": "Choose your concern online, or ring the front desk." },
+      { "title": "Meet at reception", "text": "Share your health history and current medicines." },
+      { "title": "Examination", "text": "The specialist examines you, with X-rays only where they help." },
+      { "title": "Your plan", "text": "Options, visits and fees are explained so you can decide." }
+    ]
+  },
+  "benefits": {
+    "title": "Booking and follow-up, taken care of",
+    "lead": "Our booking calendar and patient messages are powered by ClinicFlow247.",
+    "_note": "The list comes from src/lib/plan.ts for the clinic's plan (Clinic Complete); nothing the plan lacks is listed."
+  }
+}

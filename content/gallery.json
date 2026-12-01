@@ -1,0 +1,25 @@
+{
+  "_note": "Gallery: only the clinic's own photos (public/images/photos, made by `npm run photos`).",
+  "status": "approved",
+  "categories": ["Outside", "Reception", "Consult & treat", "Details"],
+  "items": [
+    { "image": "clinic-front", "caption": "Our signboard and entrance", "category": "Outside" },
+    { "image": "clinic-front-tall", "caption": "Steps up to the clinic", "category": "Outside" },
+    { "image": "clinic-entrance", "caption": "The glass entrance doors", "category": "Outside" },
+    { "image": "reception-desk", "caption": "Reception desk", "category": "Reception" },
+    { "image": "waiting-lounge", "caption": "Waiting lounge", "category": "Reception" },
+    { "image": "waiting-library", "caption": "Reading corner with dental leaflets", "category": "Reception" },
+    { "image": "waiting-tooth-chart", "caption": "Seating beside the tooth chart wall", "category": "Reception" },
+    { "image": "waiting-coffee-table", "caption": "A quiet place to wait", "category": "Reception" },
+    { "image": "treatment-chair", "caption": "Dental chair with chairside screen", "category": "Consult & treat" },
+    { "image": "treatment-room-wide", "caption": "Treatment room", "category": "Consult & treat" },
+    { "image": "treatment-room-side", "caption": "Clinician's station", "category": "Consult & treat" },
+    { "image": "consultation-desk", "caption": "Consultation room", "category": "Consult & treat" },
+    { "image": "consultation-nameplate", "caption": "Where your plan is discussed", "category": "Consult & treat" },
+    { "image": "xray-station", "caption": "Handheld X-ray unit and instruments", "category": "Consult & treat" },
+    { "image": "tooth-chart-wall", "caption": "Tooth chart on the waiting-room wall", "category": "Details" },
+    { "image": "team-board", "caption": "Our team board", "category": "Details" },
+    { "image": "tooth-art", "caption": "Wall art in the clinic", "category": "Details" },
+    { "image": "services-banner", "caption": "Treatments banner at the entrance", "category": "Details" }
+  ]
+}
