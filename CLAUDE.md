@@ -46,8 +46,8 @@ generated tenant file `tenant/andhra-dental.json`. Roles and workflows come from
 | 9 | Clinic Complete plan gating, "Powered by ClinicFlow247" footer credit | Done 1 Dec |
 | 10 | SEO: titles/descriptions, canonical, Open Graph, JSON-LD, sitemap with images, robots, breadcrumbs, internal links, security headers, address-aware local SEO | Done 1 Dec |
 | 11 | Tests: unit, contrast, originality, SEO audit, accessibility, responsive, booking end-to-end, Lighthouse | See "Quality results" |
-| 12 | Push to GitHub | See "Quality results" |
-| 13 | Deploy to staging, smoke test, report | See "Deployments" |
+| 12 | Push to GitHub | Done 1 Dec (`main`) |
+| 13 | Deploy to staging, smoke test, report | Done 1 Dec |
 | 14 | Connect booking on staging (onboard clinic, CORS) | **Waiting for the owner's yes** |
 | 15 | Production + domain mapping | **Waiting for approval and the domain** |
 
@@ -98,7 +98,22 @@ with `MSYS_NO_PATHCONV=1`.
 
 ## Quality results
 
-(filled after the final run)
+Last complete passes (1 Dec 2026, local production-like build, mock booking API):
+
+| Suite | Result |
+| --- | --- |
+| `npm run check` (lint, types, 71 unit tests, contrast, originality, build) | Pass on the final code |
+| SEO audit (34 pages + site-wide) | 42/42 |
+| Accessibility (axe, 85 checks, keyboard, reduced motion) | 85/85 |
+| Responsive (35 pages x 9 widths, 320-1920 px) | 35/35 |
+| Booking end to end (mock API) | 16/16 |
+| Lighthouse | SEO 100, Accessibility 100, Best practices 100 on every page; desktop Performance 100; mobile Performance 85-96 |
+
+**Not re-run after the last three small edits** (content-visibility on home sections, Lighthouse median-of-3,
+notes shown on staging only) because the machine ran out of memory: re-run `npm run qa` in batches
+(`QA_SKIP=...`). Mobile LCP in the lab is 2.8-3.8 s (simulated slow 4G, 4x CPU); with real browser throttling it was
+1.8-2.0 s. Measure the live domain after go-live. Staging scores SEO 69 by design (noindex).
+Tried and dropped: Next `inlineCss` (tripled HTML size, no gain).
 
 ## Deployments
 
@@ -106,6 +121,7 @@ Commands and real values: `docs/DEPLOYMENT.md` and `docs/DEPLOYMENT.local.md` (p
 
 | Date | Environment | Commit | Revision | Notes |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 | Staging | `e23ec57` | `ahdc-frontend-staging-00001-fdj` | First deploy. Smoke test 11/11. Booking not connected yet (clinic not onboarded). First build failed because an ignore rule matched `public/images`; fixed. |
 
 ## Core (ClinicFlow) behaviour this site relies on (read-only check, 1 Dec 2026)
 
