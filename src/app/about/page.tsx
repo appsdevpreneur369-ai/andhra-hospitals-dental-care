@@ -37,7 +37,7 @@ export default function AboutPage() {
       </PageHeader>
 
       <section className="section">
-        <div className="container-site grid gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+        <div className="container-site grid gap-14 lg:grid-cols-[1fr_1fr] lg:items-center">
           <div>
             <p className="eyebrow">Our approach</p>
             <h2 className="mt-4">{a.story.title}</h2>
@@ -47,9 +47,9 @@ export default function AboutPage() {
               </p>
             ))}
           </div>
-          <div className="relative mx-auto w-full max-w-[480px] pb-12 pr-10">
-            <Image src={story.src} alt={story.alt} width={story.width} height={story.height} sizes="(min-width:1024px) 440px, 90vw" className="aspect-[4/5] w-full rounded-arch object-cover shadow-lift" style={{ objectPosition: story.objectPosition }} />
-            <Image src={art.src} alt={art.alt} width={art.width} height={art.height} sizes="200px" className="absolute bottom-0 right-0 aspect-square w-[42%] rounded-brand border-[5px] border-surface object-cover shadow-lift" />
+          <div className="relative mx-auto w-full max-w-[560px] pb-10 lg:mx-0">
+            <Image src={story.src} alt={story.alt} width={story.width} height={story.height} sizes="(min-width:1024px) 560px, 92vw" className="aspect-[4/5] w-full rounded-arch object-cover shadow-photo sm:aspect-[5/6]" style={{ objectPosition: story.objectPosition }} />
+            <Image src={art.src} alt={art.alt} width={art.width} height={art.height} sizes="220px" className="absolute -bottom-0 -left-4 aspect-square w-[36%] rounded-arch object-cover shadow-photo sm:-left-8" />
           </div>
         </div>
       </section>

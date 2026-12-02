@@ -249,7 +249,7 @@ export const HomeSchema = z.object({
   status: Status,
   hero: z.object({
     badge: z.string(), titleLine1: z.string(), titleLine2: z.string(), lead: z.string(), primaryCta: z.string(),
-    images: z.object({ main: z.string(), side: z.string(), small: z.string() }),
+    images: z.object({ main: z.string() }),
     checks: z.array(z.string()),
   }),
   stats: z.object({

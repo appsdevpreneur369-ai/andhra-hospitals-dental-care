@@ -1,0 +1,492 @@
+{
+  "base": "http://localhost:3301",
+  "date": "2026-12-02T06:40:25.980Z",
+  "rows": [
+    {
+      "path": "/",
+      "title": "Andhra Hospitals Dental Care | MDS Dentists",
+      "titleLength": 43,
+      "descriptionLength": 131,
+      "words": 1912,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "WebPage"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/treatments",
+      "title": "Dental Treatments | Andhra Dental Care",
+      "titleLength": 38,
+      "descriptionLength": 140,
+      "words": 455,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/treatments/root-canal-treatment",
+      "title": "Root Canal Treatment | Andhra Dental Care",
+      "titleLength": 41,
+      "descriptionLength": 133,
+      "words": 816,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/treatments/braces",
+      "title": "Braces & Orthodontist | Andhra Dental Care",
+      "titleLength": 42,
+      "descriptionLength": 132,
+      "words": 703,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/treatments/clear-aligners",
+      "title": "Clear Aligners | Andhra Dental Care",
+      "titleLength": 35,
+      "descriptionLength": 127,
+      "words": 727,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/treatments/dental-implants",
+      "title": "Dental Implants | Andhra Dental Care",
+      "titleLength": 36,
+      "descriptionLength": 135,
+      "words": 736,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/treatments/tooth-extraction",
+      "title": "Wisdom Tooth Removal | Andhra Dental Care",
+      "titleLength": 41,
+      "descriptionLength": 132,
+      "words": 771,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/treatments/crowns-and-bridges",
+      "title": "Dental Crowns & Bridges | Andhra Dental Care",
+      "titleLength": 44,
+      "descriptionLength": 134,
+      "words": 667,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/treatments/dentures",
+      "title": "Dentures | Andhra Dental Care",
+      "titleLength": 29,
+      "descriptionLength": 130,
+      "words": 596,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/treatments/teeth-whitening",
+      "title": "Teeth Whitening | Andhra Dental Care",
+      "titleLength": 36,
+      "descriptionLength": 128,
+      "words": 607,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/treatments/check-ups-and-cleaning",
+      "title": "Dental Check-up & Cleaning | Andhra Dental Care",
+      "titleLength": 47,
+      "descriptionLength": 132,
+      "words": 583,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/doctors",
+      "title": "Our Dental Specialists | Andhra Dental Care",
+      "titleLength": 43,
+      "descriptionLength": 128,
+      "words": 392,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "BreadcrumbList",
+        "CollectionPage",
+        "IndividualPhysician",
+        "IndividualPhysician",
+        "IndividualPhysician",
+        "IndividualPhysician"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/doctors/dr-k-mounika",
+      "title": "Dr. K. Mounika, Endodontist | Andhra Dental Care",
+      "titleLength": 48,
+      "descriptionLength": 107,
+      "words": 468,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "IndividualPhysician",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/doctors/dr-p-raja-satish",
+      "title": "Dr. P. Raja Satish, Oral Surgeon | Andhra Dental Care",
+      "titleLength": 53,
+      "descriptionLength": 147,
+      "words": 488,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "IndividualPhysician",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/doctors/dr-k-jyothsna",
+      "title": "Dr. K. Jyothsna, Orthodontist | Andhra Dental Care",
+      "titleLength": 50,
+      "descriptionLength": 108,
+      "words": 419,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "IndividualPhysician",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/doctors/dr-n-sushmitha",
+      "title": "Dr. N. Sushmitha, Prosthodontist | Andhra Dental Care",
+      "titleLength": 53,
+      "descriptionLength": 129,
+      "words": 451,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "IndividualPhysician",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/book",
+      "title": "Book a Dental Appointment | Andhra Dental Care",
+      "titleLength": 46,
+      "descriptionLength": 130,
+      "words": 467,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/contact",
+      "title": "Contact, Timings & Directions | Andhra Dental Care",
+      "titleLength": 50,
+      "descriptionLength": 123,
+      "words": 342,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "ContactPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/tooth-chart",
+      "title": "Tooth Numbering Chart: Find Your Tooth | Andhra Dental Care",
+      "titleLength": 59,
+      "descriptionLength": 143,
+      "words": 753,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/about",
+      "title": "About Our Dental Clinic | Andhra Dental Care",
+      "titleLength": 44,
+      "descriptionLength": 133,
+      "words": 618,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "AboutPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/gallery",
+      "title": "Clinic Photo Gallery | Andhra Dental Care",
+      "titleLength": 41,
+      "descriptionLength": 127,
+      "words": 306,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "ImageGallery",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/patient-education",
+      "title": "Dental Health Guides | Andhra Dental Care",
+      "titleLength": 41,
+      "descriptionLength": 131,
+      "words": 458,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/patient-education/after-tooth-extraction",
+      "title": "Aftercare Following a Tooth Extraction | Andhra Dental Care",
+      "titleLength": 59,
+      "descriptionLength": 144,
+      "words": 521,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage+Article",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/patient-education/braces-or-clear-aligners",
+      "title": "Braces or Clear Aligners: How to Choose | Andhra Dental Care",
+      "titleLength": 60,
+      "descriptionLength": 142,
+      "words": 527,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage+Article",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/patient-education/do-i-need-a-root-canal",
+      "title": "Do I Need a Root Canal? Signs to Watch | Andhra Dental Care",
+      "titleLength": 59,
+      "descriptionLength": 145,
+      "words": 583,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage+Article",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/patient-education/caring-for-crowns-and-bridges",
+      "title": "How to Care for Crowns and Bridges | Andhra Dental Care",
+      "titleLength": 55,
+      "descriptionLength": 131,
+      "words": 486,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage+Article",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/patient-education/replacing-a-missing-tooth",
+      "title": "Missing Tooth: Implant, Bridge or Denture?",
+      "titleLength": 42,
+      "descriptionLength": 138,
+      "words": 542,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage+Article",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/patient-education/wisdom-tooth-pain",
+      "title": "Wisdom Tooth Pain: Causes and Options | Andhra Dental Care",
+      "titleLength": 58,
+      "descriptionLength": 127,
+      "words": 529,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage+Article",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/faqs",
+      "title": "Dental Clinic FAQs | Andhra Dental Care",
+      "titleLength": 39,
+      "descriptionLength": 122,
+      "words": 586,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/emergency",
+      "title": "Dental Emergency: First Aid & Help | Andhra Dental Care",
+      "titleLength": 55,
+      "descriptionLength": 142,
+      "words": 626,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "MedicalWebPage",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy Policy | Andhra Dental Care",
+      "titleLength": 35,
+      "descriptionLength": 142,
+      "words": 522,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/terms",
+      "title": "Terms of Use | Andhra Dental Care",
+      "titleLength": 33,
+      "descriptionLength": 132,
+      "words": 428,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/disclaimer",
+      "title": "Medical Disclaimer | Andhra Dental Care",
+      "titleLength": 39,
+      "descriptionLength": 130,
+      "words": 380,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/cookies",
+      "title": "Cookie Policy | Andhra Dental Care",
+      "titleLength": 34,
+      "descriptionLength": 132,
+      "words": 328,
+      "jsonLdTypes": [
+        "Dentist",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "issues": []
+    }
+  ],
+  "sitemapImages": 38
+}

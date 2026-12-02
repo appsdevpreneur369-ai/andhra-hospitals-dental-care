@@ -1,17 +1,17 @@
 import 'server-only';
-import { Figtree, Fraunces } from 'next/font/google';
+import { Nunito_Sans, Sora } from 'next/font/google';
 import { siteBrand } from './content';
 
 // next/font must be declared statically; brand.json picks from this registry by name (max 2 fonts). next/font downloads
 // the files at build time and serves them from this site, with metric-matched fallbacks so text never jumps.
-// Headings: Fraunces, a warm serif that echoes the serif lettering on the clinic's signboard. Body: Figtree.
-// One static weight for the headings keeps the font download small.
-const fraunces = Fraunces({ subsets: ['latin'], weight: ['600'], variable: '--font-fraunces', display: 'swap' });
-const figtree = Figtree({ subsets: ['latin'], weight: 'variable', variable: '--font-figtree', display: 'swap' });
+// Same type pairing as the Aishwarya Dental Clinic site (owner's request, 2 Dec 2026):
+// Headings: Sora (clean geometric sans). Body: Nunito Sans (friendly, very legible on phones). Both variable fonts.
+const sora = Sora({ subsets: ['latin'], weight: 'variable', variable: '--font-sora', display: 'swap' });
+const nunito = Nunito_Sans({ subsets: ['latin'], weight: 'variable', variable: '--font-nunito', display: 'swap' });
 
 const registry: Record<string, { variable: string; cssVar: string; fallback: string }> = {
-  Fraunces: { variable: fraunces.variable, cssVar: '--font-fraunces', fallback: "Georgia, 'Times New Roman', serif" },
-  Figtree: { variable: figtree.variable, cssVar: '--font-figtree', fallback: "system-ui, 'Segoe UI', Arial, sans-serif" },
+  Sora: { variable: sora.variable, cssVar: '--font-sora', fallback: "system-ui, 'Segoe UI', Arial, sans-serif" },
+  'Nunito Sans': { variable: nunito.variable, cssVar: '--font-nunito', fallback: "system-ui, 'Segoe UI', Arial, sans-serif" },
 };
 
 function font(name: string) {

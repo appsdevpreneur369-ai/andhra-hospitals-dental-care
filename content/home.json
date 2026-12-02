@@ -6,7 +6,7 @@
     "titleLine2": "our priority.",
     "lead": "Four MDS specialists for root canals, braces and aligners, implants, extractions and crowns, in one clinic{{inCity}}. You see the dentist trained for your problem.",
     "primaryCta": "Book appointment",
-    "images": { "main": "reception-desk", "side": "treatment-chair", "small": "tooth-art" },
+    "images": { "main": "clinic-front" },
     "checks": ["4 MDS specialists", "Plan and fee before treatment", "Open till 8:30 PM"]
   },
   "stats": {

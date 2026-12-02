@@ -28,7 +28,7 @@
     "warningSoft": "#FDF0DC",
     "whatsapp": "#0F7A43"
   },
-  "fonts": { "heading": "Fraunces", "body": "Figtree" },
-  "radius": "1.25rem",
+  "fonts": { "heading": "Sora", "body": "Nunito Sans" },
+  "radius": "1rem",
   "wordmark": { "primary": "Andhra Hospitals", "secondary": "Dental Care" }
 }
