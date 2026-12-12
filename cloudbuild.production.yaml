@@ -1,0 +1,30 @@
+# PRODUCTION image (Cloud Run service ahdc-frontend, served on andhrahospitalsdental.com). Indexable, no OTP hint.
+# Only after the owner's approval. _API_URL is passed on the command line (docs/DEPLOYMENT.local.md).
+#   gcloud builds submit --config cloudbuild.production.yaml --substitutions _TAG=<git sha>,_API_URL=<prod API>/api/v1 .
+substitutions:
+  _TAG: manual
+  _REGION: asia-south1
+  _REPOSITORY: clinicflow
+  _IMAGE_NAME: ahdc-frontend
+  _SITE_URL: https://andhrahospitalsdental.com
+  _API_URL: ''
+  _PORTAL_URL: https://clinicflow247.com
+  _GOOGLE_VERIFICATION: ''
+steps:
+  - id: build
+    name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - --build-arg=NEXT_PUBLIC_SITE_ENV=production
+      - --build-arg=NEXT_PUBLIC_SHOW_PLACEHOLDER_BADGES=false
+      - --build-arg=NEXT_PUBLIC_NOINDEX=false
+      - --build-arg=NEXT_PUBLIC_SITE_URL=${_SITE_URL}
+      - --build-arg=NEXT_PUBLIC_CLINICFLOW_API_URL=${_API_URL}
+      - --build-arg=NEXT_PUBLIC_CLINICFLOW_CLINIC_SLUG=andhra-hospitals-dental-care
+      - --build-arg=NEXT_PUBLIC_PORTAL_BASE_URL=${_PORTAL_URL}
+      - --build-arg=NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION=${_GOOGLE_VERIFICATION}
+      - -t
+      - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPOSITORY}/${_IMAGE_NAME}:${_TAG}-prod
+      - .
+images:
+  - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPOSITORY}/${_IMAGE_NAME}:${_TAG}-prod

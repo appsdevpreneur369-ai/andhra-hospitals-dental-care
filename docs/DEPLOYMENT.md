@@ -61,3 +61,13 @@ name, so a plain CNAME does not work. Options:
 
 Needed from the clinic: the domain name, the registrar it was bought from, and either registrar access or someone who
 can change nameservers / DNS records when asked.
+
+## Production as deployed (12 Dec 2026)
+
+- Image: `gcloud builds submit --config cloudbuild.production.yaml --substitutions _TAG=<sha>,_API_URL=<prod API>/api/v1 .`
+- Cloud Run service `ahdc-frontend` (port 3000, 256Mi, 1 CPU, min 0), then `gcloud run deploy` with the `-prod` image.
+- Domain: Firebase Hosting site `andhrahospitalsdental`, one `**` rewrite to `ahdc-frontend`; www redirects to the apex.
+- DNS (Hostinger): A `@` 199.36.158.100, TXT `@` `hosting-site=andhrahospitalsdental`, CNAME `www` `andhrahospitalsdental.web.app`.
+  Previous values, for rollback: A `@` 2.57.91.91, CNAME `www` `andhrahospitalsdental.com`.
+- Booking: `python scripts/prod/setup-production.py --admin-email <super admin>`, then append the apex, www and run.app
+  origins to the production API CORS list (append, never replace; note the revision first).

@@ -131,6 +131,7 @@ Commands and real values: `docs/DEPLOYMENT.md` and `docs/DEPLOYMENT.local.md` (p
 | --- | --- | --- | --- | --- |
 | 2026-12-01 | Staging | `e23ec57` | `ahdc-frontend-staging-00001-fdj` | First deploy. Smoke test 11/11. Booking not connected yet (clinic not onboarded). First build failed because an ignore rule matched `public/images`; fixed. |
 | 2026-12-11 | Staging | uncommitted (image tag `cb69346-doctor1`) | `ahdc-frontend-staging-00003-mf2` | Only Dr. Mounika (photo spotlight), consultants and team board removed, no Draft labels, confirmation names the clinic. Smoke 12/12; check, SEO, accessibility, responsive, booking pass; Lighthouse not re-run. |
+| 2026-12-12 | **Production** | `5acf3a0` | `ahdc-frontend-00001-tn2` | Owner asked for production on andhrahospitalsdental.com. Firebase Hosting site `andhrahospitalsdental` rewrites to Cloud Run; Hostinger DNS A `@` 199.36.158.100 (was parking 2.57.91.91), TXT `hosting-site=`, CNAME `www`. Smoke on run.app 12/13 (canonical points at the domain, as intended). Booking not connected: clinic not onboarded on production, CORS not yet added. |
 
 ## Core (ClinicFlow) behaviour this site relies on (read-only check, 1 Dec 2026)
 
