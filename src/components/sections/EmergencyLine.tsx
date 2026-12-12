@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { Icon } from '@/components/ui/Icon';
-import { DraftBadge } from '@/components/ui/primitives';
 import { siteEmergency } from '@/lib/content';
 import { channels } from '@/lib/links';
 import { cn } from '@/lib/cn';
@@ -18,7 +17,7 @@ export function EmergencyLine({ className, showGuideLink = true }: { className?:
           </span>
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-cta">
-              {a.label} <DraftBadge status={a.status} className="ml-1" />
+              {a.label}
             </p>
             <h2 id="urgent-help" className="mt-1 text-[1.45rem] sm:text-[1.75rem]">
               {a.title}

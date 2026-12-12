@@ -18,7 +18,7 @@
     { "image": "consultation-nameplate", "caption": "Where your plan is discussed", "category": "Consult & treat" },
     { "image": "xray-station", "caption": "Handheld X-ray unit and instruments", "category": "Consult & treat" },
     { "image": "tooth-chart-wall", "caption": "Tooth chart on the waiting-room wall", "category": "Details" },
-    { "image": "team-board", "caption": "Our team board", "category": "Details" },
+    { "image": "dr-mounika", "caption": "Dr. K. Mounika at the consultation desk", "category": "Consult & treat" },
     { "image": "tooth-art", "caption": "Wall art in the clinic", "category": "Details" },
     { "image": "services-banner", "caption": "Treatments banner at the entrance", "category": "Details" }
   ]

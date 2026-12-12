@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { BookButton } from '@/components/booking/BookButton';
-import { ArticleCard, DoctorCard, specialistNames, TreatmentCard } from '@/components/cards';
+import { ArticleCard, TreatmentCard } from '@/components/cards';
+import { DoctorFeature } from '@/components/doctor';
 import { AfterVisit } from '@/components/sections/AfterVisit';
 import { ClinicTour } from '@/components/sections/ClinicTour';
 import { EmergencyLine } from '@/components/sections/EmergencyLine';
@@ -14,7 +15,7 @@ import { Icon, WhatsAppIcon } from '@/components/ui/Icon';
 import { Accordion, SectionHead, SectionHeadRow } from '@/components/ui/primitives';
 import { Sunburst } from '@/components/ui/Sunburst';
 import { chartConcerns } from '@/lib/chart';
-import { articles, categories, getCategory, getImage, siteDoctors, siteFaqs, siteGallery, siteHome, sitePages, sitePlan } from '@/lib/content';
+import { articles, categories, getCategory, getImage, siteFaqs, siteGallery, siteHome, sitePages, sitePlan } from '@/lib/content';
 import { contentReviews } from '@/lib/google-reviews';
 import { webPageJsonLd } from '@/lib/jsonld';
 import { channels, directionsHref, generalWhatsappHref } from '@/lib/links';
@@ -37,7 +38,7 @@ export default function HomePage() {
   });
   const journeys = h.journeys.tabs.map((slug) => {
     const c = getCategory(slug)!;
-    return { slug, title: c.shortTitle, icon: c.icon, tagline: c.tagline, who: `With ${specialistNames(c)}`, steps: c.steps };
+    return { slug, title: c.shortTitle, icon: c.icon, tagline: c.tagline, who: 'Starts with a consultation', steps: c.steps };
   });
   const [big1, big2, ...rest] = categories;
 
@@ -113,18 +114,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ---------- Specialists ---------- */}
-      <section className="section scroll-mt-20 bg-surfaceAlt" id="specialists" aria-labelledby="specialists-title">
-        <div className="container-site">
-          <SectionHeadRow eyebrow={h.specialists.eyebrow} title={fill(h.specialists.title)} lead={h.specialists.lead} id="specialists-title" href="/doctors" link="All specialists" />
-          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {siteDoctors.map((d) => (
-              <li key={d.id}>
-                <DoctorCard d={d} />
-              </li>
-            ))}
-          </ul>
-          <dl className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-brand border border-border bg-border lg:grid-cols-4">
+      {/* ---------- The doctor ---------- */}
+      <section className="section relative scroll-mt-20 overflow-hidden bg-surfaceAlt" id="doctor" aria-labelledby="doctor-title">
+        <div aria-hidden="true" className="bg-dots pointer-events-none absolute left-0 top-0 h-64 w-64 opacity-60" />
+        <div className="container-site relative">
+          <DoctorFeature eyebrow={h.doctor.eyebrow} lead={h.doctor.lead} id="doctor-title" />
+          <dl className="mt-16 grid grid-cols-2 gap-px overflow-hidden rounded-brand border border-border bg-border lg:grid-cols-4">
             {h.stats.items.map((s) => (
               <div key={s.label} className="flex flex-col bg-surface p-5 sm:p-6">
                 <dt className="order-2 mt-2 flex items-center gap-2 text-sm font-extrabold uppercase tracking-[0.08em] text-primary">

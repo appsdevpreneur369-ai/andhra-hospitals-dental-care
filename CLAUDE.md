@@ -1,6 +1,6 @@
 # CLAUDE.md — Andhra Hospitals Dental Care website (AHDC)
 
-Public website for **Andhra Hospitals Dental Care** (four MDS specialists, "Your smile, our priority"), on
+Public website for **Andhra Hospitals Dental Care** (owner and lead dentist Dr. K. Mounika, "Your smile, our priority"), on
 ClinicFlow247 **Clinic Complete**. Project code **AHDC**, ClinicFlow slug `andhra-hospitals-dental-care`.
 Repo: https://github.com/appsdevpreneur369-ai/andhra-hospitals-dental-care (**public**), branch `main`.
 
@@ -8,13 +8,21 @@ Repo: https://github.com/appsdevpreneur369-ai/andhra-hospitals-dental-care (**pu
 generated tenant file `tenant/andhra-dental.json`. Roles and workflows come from ClinicFlow core.
 **Never fork core**; `D:\ClinicFlow`, `D:\AISHWARYA`, `D:\SPDC`, `D:\DR-SINDHU`, `D:\SMSDC` are **read-only** from here.
 
+## Owner decisions (11 Dec 2026)
+
+- **Dr. K. Mounika is the main doctor and clinic owner.** She is the only doctor on the site: **never show consultants**
+  (no names, specialities, team section or team-board photo). This replaces the four-specialist notes further down.
+- All content is approved by the doctor: **no "Draft" labels**.
+- Booking messages say "Your appointment at <clinic name> is confirmed" and **never name a doctor**. The website does
+  this; ClinicFlow core's SMS, WhatsApp and e-mail still name the doctor (parked, needs a core change).
+
 ## Hard rules
 
 - **Production only after the owner's explicit approval.** Staging first, always.
 - **Ask first** before anything that changes shared ClinicFlow services (onboarding, CORS, env vars, demo data), and
   check no other session is deploying core (`gcloud builds list --ongoing`).
 - **Never invent** address, phone, email, WhatsApp, registration numbers, experience, reviews, ratings, prices or
-  patient counts. Missing = `status: placeholder` (Draft badge on staging, hidden or neutral on the live site).
+  patient counts. Missing = `status: placeholder` (hidden or neutral on the site).
 - **No stock photos of people** as doctors or patients. Initials until real photos arrive.
 - **The repo is public:** never commit `images/` (originals), `credentials/`, `*.local.*`, logins or personal e-mails.
 - **The site only promises what the plan includes** (`src/lib/plan-matrix.mjs`).
@@ -122,6 +130,7 @@ Commands and real values: `docs/DEPLOYMENT.md` and `docs/DEPLOYMENT.local.md` (p
 | Date | Environment | Commit | Revision | Notes |
 | --- | --- | --- | --- | --- |
 | 2026-12-01 | Staging | `e23ec57` | `ahdc-frontend-staging-00001-fdj` | First deploy. Smoke test 11/11. Booking not connected yet (clinic not onboarded). First build failed because an ignore rule matched `public/images`; fixed. |
+| 2026-12-11 | Staging | uncommitted (image tag `cb69346-doctor1`) | `ahdc-frontend-staging-00003-mf2` | Only Dr. Mounika (photo spotlight), consultants and team board removed, no Draft labels, confirmation names the clinic. Smoke 12/12; check, SEO, accessibility, responsive, booking pass; Lighthouse not re-run. |
 
 ## Core (ClinicFlow) behaviour this site relies on (read-only check, 1 Dec 2026)
 

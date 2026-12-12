@@ -2,13 +2,13 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BookButton } from '@/components/booking/BookButton';
 import { Icon } from '@/components/ui/Icon';
-import { sitePages } from '@/lib/content';
+import { headDoctor, sitePages } from '@/lib/content';
 
 export const metadata: Metadata = { title: sitePages.notFound.title, robots: { index: false } };
 
 const LINKS = [
   { href: '/treatments', label: 'Treatments', icon: 'tooth' },
-  { href: '/doctors', label: 'Our specialists', icon: 'users' },
+  { href: `/doctors/${headDoctor.slug}`, label: 'Our doctor', icon: 'users' },
   { href: '/contact', label: 'Contact & timings', icon: 'map-pin' },
   { href: '/emergency', label: 'Dental emergency', icon: 'siren' },
 ];

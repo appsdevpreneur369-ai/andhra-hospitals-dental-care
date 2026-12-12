@@ -1,11 +1,12 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { BookButton } from '@/components/booking/BookButton';
-import { ArticleCard, DoctorMini, TreatmentCard } from '@/components/cards';
+import { ArticleCard, TreatmentCard } from '@/components/cards';
+import { DoctorMini } from '@/components/doctor';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Icon } from '@/components/ui/Icon';
-import { Accordion, DraftBadge } from '@/components/ui/primitives';
+import { Accordion } from '@/components/ui/primitives';
 import { articles, categories, getCategory, getDoctorById, getImage, siteServices } from '@/lib/content';
 import { faqJsonLd, treatmentJsonLd } from '@/lib/jsonld';
 import { channels } from '@/lib/links';
@@ -31,7 +32,7 @@ export default async function CategoryPage({ params }: PageProps<'/treatments/[c
   return (
     <>
       <JsonLd data={[treatmentJsonLd(c, path), ...(c.faqs.length ? [faqJsonLd(c.faqs)] : [])]} />
-      <PageHeader title={c.title} intro={c.short} image={getImage(c.image)} crumbs={[{ name: 'Treatments', path: '/treatments' }, { name: c.shortTitle, path }]} badge={<DraftBadge status={c.status} />}>
+      <PageHeader title={c.title} intro={c.short} image={getImage(c.image)} crumbs={[{ name: 'Treatments', path: '/treatments' }, { name: c.shortTitle, path }]}>
         <p className="mt-3 flex items-center gap-2 font-heading text-lg text-cta">
           <Icon name={c.icon} className="h-6 w-6 shrink-0" /> {c.tagline}
         </p>
@@ -98,7 +99,7 @@ export default async function CategoryPage({ params }: PageProps<'/treatments/[c
           </div>
 
           <aside className="space-y-5 lg:sticky lg:top-28 lg:self-start">
-            <h2 className="text-[1.5rem]">Who treats you</h2>
+            <h2 className="text-[1.5rem]">Your consultation</h2>
             {doctors.map((d) => (
               <DoctorMini key={d.id} d={d} />
             ))}

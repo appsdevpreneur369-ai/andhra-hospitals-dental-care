@@ -98,24 +98,31 @@ describe('facts and what is never invented', () => {
     expect(c.hours.days.find((d: { day: string }) => d.day === 'sunday').sessions).toEqual([]);
   });
 
-  it('the four specialists are the ones on the team board', () => {
+  it('only the main doctor is shown: Dr. K. Mounika, clinic owner', () => {
     const docs = read('doctors.json').doctors;
-    expect(docs.map((d: { displayName: string; specialty: string }) => `${d.displayName} | ${d.specialty}`)).toEqual([
-      'Dr. K. Mounika | Endodontist',
-      'Dr. P. Raja Satish | Oral & Maxillofacial Surgeon',
-      'Dr. K. Jyothsna | Orthodontist',
-      'Dr. N. Sushmitha | Prosthodontist',
+    expect(docs.map((d: { displayName: string; specialty: string; role: string }) => `${d.displayName} | ${d.specialty} | ${d.role}`)).toEqual([
+      'Dr. K. Mounika | Endodontist | Clinic Owner & Lead Dentist',
     ]);
   });
 
-  it('unknown facts stay empty: registration numbers, experience, photos, reviews', () => {
+  it('no visible copy names a consultant, and no draft wording is left', () => {
+    expect(copy()).not.toMatch(/raja satish|jyothsna|sushmitha|orthodontist|prosthodontist|maxillofacial|consultants?\b|team board/i);
+    expect(copy()).not.toMatch(/draft text|draft: true/i);
+  });
+
+  it('unknown facts stay empty: registration number, experience, reviews', () => {
     for (const d of read('doctors.json').doctors) {
       expect(d.registrationNumber).toBe('');
       expect(d.experienceYears).toBeNull();
-      expect(d.photo).toBeNull();
       expect(DoctorSchema.safeParse({ ...d, registrationNumber: 'PENDING-VERIFICATION' }).success).toBe(false);
     }
     expect(read('clinic.json').google).toBeUndefined();
+  });
+
+  it('booking messages name the clinic, never a doctor', () => {
+    const booking = read('booking.json');
+    expect(`${booking.whatsappMessage} ${booking.enquiryMessage}`).not.toMatch(/doctor|Dr\./i);
+    for (const m of read('home.json').afterVisit.messages) expect(m.text).not.toMatch(/Dr\.|Mounika/);
   });
 
   it('never publishes prices, never calls a doctor he or she', () => {

@@ -1,5 +1,5 @@
 {
-  "status": "placeholder",
+  "status": "approved",
   "_note": "Booking popup + wizard (docs/BOOKING.md). 'mode' is the preferred mode; the site falls back automatically clinicflow -> enquiry -> whatsapp when a mode is unavailable, and never shows a success the API did not return. WhatsApp is offered only once clinic.json whatsapp is approved; until then the last resort is 'call the clinic'.",
   "mode": "clinicflow",
   "clinicflow": {
@@ -22,8 +22,8 @@
     "excludedPaths": ["/book", "/privacy", "/terms", "/disclaimer", "/cookies", "/emergency", "/contact", "/tooth-chart"]
   },
   "consent": "I have read the privacy policy and allow Andhra Hospitals Dental Care to reach me about this visit on WhatsApp, SMS, phone or email.",
-  "whatsappMessage": "Hello {{clinic}}, I would like an appointment.\nName: {{name}}\nMobile: {{phone}}\nConcern: {{problem}}\nDoctor: {{doctor}}\nPreferred date: {{day}}\nPreferred time: {{time}}\n(sent from your website)",
-  "enquiryMessage": "Website appointment request.\nConcern: {{problem}}\nDoctor: {{doctor}}\nPreferred date: {{day}}\nPreferred time: {{time}}",
+  "whatsappMessage": "Hello {{clinic}}, I would like an appointment.\nName: {{name}}\nMobile: {{phone}}\nConcern: {{problem}}\nPreferred date: {{day}}\nPreferred time: {{time}}\n(sent from your website)",
+  "enquiryMessage": "Website appointment request.\nConcern: {{problem}}\nPreferred date: {{day}}\nPreferred time: {{time}}",
   "generalWhatsappMessage": "Hello {{clinic}}, I would like to ask something before I visit.",
   "note": "Swollen face, bleeding that will not stop or severe pain? Do not wait for an online slot: call the clinic."
 }

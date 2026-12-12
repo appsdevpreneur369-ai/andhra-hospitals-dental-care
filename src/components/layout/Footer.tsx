@@ -5,7 +5,6 @@ import { channels, directionsHref, resolveHref } from '@/lib/links';
 import { showsPoweredBy } from '@/lib/plan-matrix.mjs';
 import { fullAddress, hasAddress } from '@/lib/vars';
 import { BookButton } from '../booking/BookButton';
-import { DraftBadge } from '../ui/primitives';
 import { Icon } from '../ui/Icon';
 import { Sunburst } from '../ui/Sunburst';
 import { Logo } from './Logo';
@@ -41,7 +40,7 @@ export function Footer() {
               <p className="flex gap-3">
                 <Icon name="map-pin" className="mt-1 h-5 w-5 shrink-0 text-gold" />
                 <span>
-                  {hasAddress ? fullAddress : 'Full address will be published shortly. Call us for directions.'} <DraftBadge status={siteClinic.address.status} onDark />
+                  {hasAddress ? fullAddress : 'Full address will be published shortly. Call us for directions.'}
                   {directionsHref && (
                     <>
                       <br />

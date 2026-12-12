@@ -24,7 +24,7 @@ const ERRORS: Record<string, string> = {
   emailTaken: 'This email already has a patient account. Sign in on the patient portal to book, or use a different email.',
   conflict: 'The booking system could not accept this booking. Please check your details or choose another time.',
   otpInvalid: 'That code is not correct or has expired. Check the SMS or ask for a new code.',
-  notFound: 'Online booking is not available for this doctor right now.',
+  notFound: 'Online booking is not available right now.',
   invalidResponse: 'The booking system sent an unexpected reply. Please try again.',
   unavailable: 'Online booking is not available right now.',
 };
@@ -325,7 +325,7 @@ export function BookingWizard({ config, prefill = {}, onBooked, headingLevel = '
       {step === 'problem' && (
         <div>
           {heading(<>What&apos;s troubling you?</>)}
-          <p className="mt-1 text-textSecondary">Pick the closest match. We&apos;ll match you with the right specialist.</p>
+          <p className="mt-1 text-textSecondary">Pick the closest match. Then pick a day and time.</p>
           <div className="mt-5 flex flex-wrap gap-2.5">
             {config.problems.map((p) => (
               <button
@@ -401,10 +401,9 @@ export function BookingWizard({ config, prefill = {}, onBooked, headingLevel = '
       {step === 'date' && (
         <div>
           {heading(<>Pick a day</>)}
-          {doctorSlugs.length === 1 && doctor(doctorSlugs[0]) && (
+          {option && (
             <p className="mt-1 text-textSecondary">
-              With <strong className="text-text">{doctor(doctorSlugs[0])!.displayName}</strong>, {doctor(doctorSlugs[0])!.specialty}
-              {option ? ` · ${option.label}` : ''}
+              For <strong className="text-text">{option.label}</strong>
             </p>
           )}
           {next && (
@@ -422,7 +421,7 @@ export function BookingWizard({ config, prefill = {}, onBooked, headingLevel = '
               <span>
                 <span className="block font-semibold text-text">Next available</span>
                 <span className="text-sm text-textSecondary">
-                  {fmtDate(next.date, { weekday: 'long', day: 'numeric', month: 'short' })}, {fmtTime(next.time)} · {doctor(next.doctorSlug)?.displayName}
+                  {fmtDate(next.date, { weekday: 'long', day: 'numeric', month: 'short' })}, {fmtTime(next.time)}
                 </span>
               </span>
             </button>
@@ -500,7 +499,7 @@ export function BookingWizard({ config, prefill = {}, onBooked, headingLevel = '
         >
           {heading(<>Your details</>)}
           {modeNote && <p className="mt-3 rounded-xl bg-tint px-4 py-2.5 text-sm text-text">{modeNote}</p>}
-          <Summary config={config} option={option?.label} doctor={doctor(slot?.doctorSlug ?? '')?.displayName} date={date} time={slot?.time} />
+          <Summary clinic={config.clinic.name} option={option?.label} date={date} time={slot?.time} />
           <div className="mt-5 grid gap-4">
             <Field id="bk-name" label="Full name" error={touched ? fieldErrors.name : null}>
               <input id="bk-name" autoComplete="name" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className="input" />
@@ -669,13 +668,13 @@ function Field({ id, label, hint, error, children }: { id: string; label: string
   );
 }
 
-function Summary({ option, doctor, date, time }: { config: BookingClientConfig; option?: string; doctor?: string; date: string | null; time?: string }) {
+function Summary({ clinic, option, date, time }: { clinic: string; option?: string; date: string | null; time?: string }) {
   return (
     <dl className="mt-4 grid grid-cols-[auto,1fr] gap-x-4 gap-y-1 rounded-brand bg-tint px-4 py-3 text-sm">
       <dt className="text-textSecondary">Concern</dt>
       <dd className="font-medium text-text">{option}</dd>
-      <dt className="text-textSecondary">Doctor</dt>
-      <dd className="font-medium text-text">{doctor}</dd>
+      <dt className="text-textSecondary">Clinic</dt>
+      <dd className="font-medium text-text">{clinic}</dd>
       <dt className="text-textSecondary">When</dt>
       <dd className="font-medium text-text">
         {date ? fmtDate(date, { weekday: 'short', day: 'numeric', month: 'short' }) : ''}, {time ? fmtTime(time) : 'any time'}
@@ -691,7 +690,7 @@ function Result({ result, config, optionLabel, headingRef, H }: { result: Bookin
     const ics = buildIcs({
       uid: `${result.appointmentId}@andhra-dental-care`,
       title: `Dental appointment — ${config.clinic.name}`,
-      description: `${optionLabel} with ${result.doctorName}`,
+      description: `${optionLabel} at ${config.clinic.name}`,
       location: config.clinic.address || config.clinic.name,
       date: result.date,
       start: result.time,
@@ -703,10 +702,10 @@ function Result({ result, config, optionLabel, headingRef, H }: { result: Bookin
           <Icon name="check" className="h-7 w-7" strokeWidth={2.5} />
         </span>
         <H ref={headingRef} tabIndex={-1} className="mt-4 text-2xl outline-none">
-          {confirmed ? 'Your appointment is confirmed' : 'Your booking has been received'}
+          {confirmed ? `Your appointment at ${config.clinic.name} is confirmed` : `Your booking at ${config.clinic.name} has been received`}
         </H>
         <p className="mt-2 text-textSecondary">
-          {result.doctorName} · {fmtDate(result.date, { weekday: 'long', day: 'numeric', month: 'long' })} at {fmtTime(result.time)}
+          {fmtDate(result.date, { weekday: 'long', day: 'numeric', month: 'long' })} at {fmtTime(result.time)}
         </p>
         {!confirmed && <p className="mt-2 text-sm text-textSecondary">Status from the clinic&apos;s system: {result.status}. The clinic will confirm it.</p>}
         <p className="mt-2 text-sm text-textSecondary">Your confirmation and a reminder before the visit will reach your mobile.</p>

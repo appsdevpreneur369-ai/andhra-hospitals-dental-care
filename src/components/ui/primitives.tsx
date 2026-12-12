@@ -1,26 +1,7 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
-import type { Status } from '@/lib/content/schemas';
-import { SHOW_BADGES } from '@/lib/site';
 import { cn } from '@/lib/cn';
 import { Icon } from './Icon';
-
-/** "Draft" badge on placeholder content — only when NEXT_PUBLIC_SHOW_PLACEHOLDER_BADGES=true (local and staging). */
-export function DraftBadge({ status, className, onDark }: { status: Status | undefined; className?: string; onDark?: boolean }) {
-  if (!SHOW_BADGES || status !== 'placeholder') return null;
-  return (
-    <span
-      className={cn(
-        'inline-flex h-6 shrink-0 items-center rounded-md border px-2 align-middle font-body text-xs font-semibold uppercase tracking-wide',
-        onDark ? 'border-gold/60 text-gold' : 'border-warning/40 bg-warningSoft text-warning',
-        className,
-      )}
-      title="Placeholder content: awaiting the clinic's confirmation"
-    >
-      Draft
-    </span>
-  );
-}
 
 export function SectionHead({ eyebrow, title, lead, center, id, onDark, className }: { eyebrow?: string; title: string; lead?: string; center?: boolean; id?: string; onDark?: boolean; className?: string }) {
   return (
@@ -43,26 +24,6 @@ export function SectionHeadRow({ href, link, ...head }: { href: string; link: st
         {link} <Icon name="arrow-right" className="h-4 w-4" />
       </Link>
     </div>
-  );
-}
-
-/** Initials in the arch shape until real doctor photos exist (never stock photos of people as our doctors). */
-export function Monogram({ initials, tone = 0, size = 'md', className }: { initials: string; tone?: number; size?: 'sm' | 'md' | 'lg'; className?: string }) {
-  const tones = ['bg-tint text-primaryDeep', 'bg-ctaSoft text-cta', 'bg-goldSoft text-warning', 'bg-sageSoft text-primaryDeep'];
-  return (
-    <span
-      aria-hidden="true"
-      className={cn(
-        'inline-flex shrink-0 items-center justify-center font-heading',
-        tones[tone % tones.length],
-        size === 'sm' && 'h-14 w-12 rounded-arch text-lg',
-        size === 'md' && 'h-24 w-20 rounded-arch text-3xl',
-        size === 'lg' && 'h-52 w-44 rounded-arch text-6xl',
-        className,
-      )}
-    >
-      {initials}
-    </span>
   );
 }
 

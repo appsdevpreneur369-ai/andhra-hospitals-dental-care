@@ -2,7 +2,6 @@ import Image from 'next/image';
 import { MapFacade } from '@/components/contact/MapFacade';
 import { Icon } from '@/components/ui/Icon';
 import { OpenStatus } from '@/components/ui/OpenStatus';
-import { DraftBadge } from '@/components/ui/primitives';
 import { getImage, siteClinic } from '@/lib/content';
 import { dayRangeShort, formatSessions, groupDays } from '@/lib/hours';
 import { channels, directionsHref, mapEmbedSrc } from '@/lib/links';
@@ -39,7 +38,7 @@ export function VisitCard() {
         <p className="flex gap-3">
           <Icon name="map-pin" className="mt-1 h-5 w-5 shrink-0 text-cta" />
           <span>
-            {hasAddress ? fullAddress : 'Full address coming soon. Call us and we will guide you.'} <DraftBadge status={siteClinic.address.status} />
+            {hasAddress ? fullAddress : 'Full address coming soon. Call us and we will guide you.'}
           </span>
         </p>
         <div className="mt-4 flex flex-wrap gap-3">

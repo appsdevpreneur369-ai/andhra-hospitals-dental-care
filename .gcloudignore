@@ -14,3 +14,5 @@ public/images/opt
 .env*
 !.env.example
 *.log
+# unprocessed doctor photo (the site uses the prepared copy, public/images/photos/dr-mounika.jpg)
+/public/images/photos/doctor/

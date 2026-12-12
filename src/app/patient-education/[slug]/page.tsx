@@ -2,15 +2,13 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { BookButton } from '@/components/booking/BookButton';
-import { DoctorMini } from '@/components/cards';
+import { DoctorMini } from '@/components/doctor';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Icon } from '@/components/ui/Icon';
-import { DraftBadge } from '@/components/ui/primitives';
 import { articles, getArticle, getCategory, getDoctorById, getImage } from '@/lib/content';
 import { articleJsonLd } from '@/lib/jsonld';
 import { pageMetadata } from '@/lib/seo';
-import { SHOW_BADGES } from '@/lib/site';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => articles.map((a) => ({ slug: a.meta.slug }));
@@ -33,12 +31,11 @@ export default async function ArticlePage({ params }: PageProps<'/patient-educat
   return (
     <>
       <JsonLd data={articleJsonLd({ path, title: m.title, description: m.description, datePublished: m.datePublished, image: m.image, wordCount: a.words })} />
-      <PageHeader title={m.title} intro={m.description} crumbs={[{ name: 'Health guides', path: '/patient-education' }, { name: m.category, path }]} badge={<DraftBadge status={m.status} />}>
+      <PageHeader title={m.title} intro={m.description} crumbs={[{ name: 'Health guides', path: '/patient-education' }, { name: m.category, path }]}>
         <p className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm text-textSecondary">
           <span>{m.readingMinutes} min read</span>
           <time dateTime={m.datePublished}>{new Date(m.datePublished).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time>
           {reviewer && m.reviewStatus === 'reviewed' && <span>Reviewed by {reviewer.displayName}</span>}
-          {reviewer && m.reviewStatus !== 'reviewed' && SHOW_BADGES && <span>Review by {reviewer.displayName} pending</span>}
         </p>
       </PageHeader>
       <article className="section">

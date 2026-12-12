@@ -111,10 +111,9 @@ async function ogImage(file, imageId, title, kicker) {
 
 fs.rmSync(path.join(root, 'public/images/og'), { recursive: true, force: true });
 fs.rmSync(path.join(root, 'public/images/og.png'), { force: true });
-await ogImage('public/images/og.jpg', 'reception-desk', 'Your smile, our priority', '4 MDS specialists under one roof');
+await ogImage('public/images/og.jpg', 'reception-desk', 'Your smile, our priority', 'Complete dental care under one roof');
 const plain = [
   ['about', 'waiting-tooth-chart', pages.about.h1],
-  ['doctors', 'team-board', pages.doctors.h1],
   ['treatments', 'treatment-chair', pages.treatments.h1],
   ['tooth-chart', 'tooth-chart-wall', pages.toothChart.h1],
   ['gallery', 'waiting-lounge', pages.gallery.h1],
@@ -126,7 +125,7 @@ const plain = [
 ];
 for (const [key, image, title] of plain) await ogImage(`public/images/og/${key}.jpg`, image, fill(title), 'Complete dental care under one roof');
 for (const s of services) await ogImage(`public/images/og/treatment-${s.slug}.jpg`, s.image, s.title, s.tagline);
-for (const d of doctors) await ogImage(`public/images/og/doctor-${d.slug}.jpg`, 'consultation-desk', d.displayName, `${d.specialty}, ${d.qualification}`);
+for (const d of doctors) await ogImage(`public/images/og/doctor-${d.slug}.jpg`, d.photo, d.displayName, `${d.specialty}, ${d.qualification}`);
 for (const f of fs.readdirSync(path.join(root, 'content/education'))) {
   const { data } = matter(fs.readFileSync(path.join(root, 'content/education', f), 'utf8'));
   await ogImage(`public/images/og/guide-${data.slug}.jpg`, data.image, data.title, 'Dental health guide');

@@ -5,9 +5,9 @@ description: "Three ways to replace a missing tooth compared: how each is suppor
 category: Replacing teeth
 image: tooth-chart-wall
 datePublished: "2026-12-01"
-reviewedBy: sushmitha
-reviewStatus: pending
-status: placeholder
+reviewedBy: mounika
+reviewStatus: reviewed
+status: approved
 readingMinutes: 4
 featured: false
 related: dental-implants
@@ -36,6 +36,6 @@ Bring these points to your consultation:
 - Your general health, including diabetes and tobacco use
 - How soon you need the tooth, and your budget
 
-A prosthodontist can lay out which options are realistic for your mouth and what each one costs.
+Your dentist can lay out which options are realistic for your mouth and what each one costs.
 
 *General guidance only: a dentist has to see your teeth to advise you.*

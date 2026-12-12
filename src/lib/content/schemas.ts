@@ -154,6 +154,8 @@ export const DoctorSchema = z.object({
   displayName: z.string().min(1),
   initials: z.string().min(1).max(3),
   qualification: z.string().min(1),
+  /** The doctor's position in the clinic, shown beside the name. */
+  role: z.string().min(1),
   specialty: z.string().min(1),
   shortName: z.string().min(1),
   focusLine: z.string().min(1),
@@ -257,7 +259,8 @@ export const HomeSchema = z.object({
     items: z.array(z.object({ value: z.string(), label: z.string(), sub: z.string(), icon: z.string(), source: z.string().min(3) })),
   }),
   concerns: Head,
-  specialists: Head,
+  /** The "Meet your doctor" feature. */
+  doctor: Head,
   treatments: Head,
   /** The interactive tooth chart modelled on the clinic's waiting-room wall. */
   toothChart: Head.extend({ linkLabel: z.string() }),
@@ -339,7 +342,7 @@ const PageMeta = z.object({
 });
 export const PagesSchema = z.object({
   _note: Note,
-  home: PageMeta, about: PageMeta, doctors: PageMeta, treatments: PageMeta, gallery: PageMeta, education: PageMeta,
+  home: PageMeta, about: PageMeta, treatments: PageMeta, gallery: PageMeta, education: PageMeta,
   toothChart: PageMeta, faqs: PageMeta, book: PageMeta, contact: PageMeta, emergency: PageMeta, privacy: PageMeta, terms: PageMeta,
   disclaimer: PageMeta, cookies: PageMeta,
   notFound: z.object({ title: z.string(), h1: z.string(), intro: z.string() }),

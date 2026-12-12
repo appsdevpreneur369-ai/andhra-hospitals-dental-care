@@ -22,7 +22,8 @@ export const PHOTOS = [
   { id: 'clinic-entrance', file: 'exterior-entrance.jpeg', crop: box(345, 0, 1255, 1100) },
   { id: 'reception-desk', file: 'reception-3.jpeg', crop: box(0, 90, 1200, 1480), blur: [box(176, 878, 76, 82)] },
   { id: 'waiting-lounge', file: 'waiting-room-4.jpeg' },
-  { id: 'waiting-tooth-chart', file: 'waiting-room-1.jpeg' },
+  // Cropped on the right so the wall board listing individual doctors is out of frame.
+  { id: 'waiting-tooth-chart', file: 'waiting-room-1.jpeg', crop: box(0, 0, 990, 1600) },
   { id: 'tooth-chart-wall', file: 'waiting-room-left-2.jpeg' },
   { id: 'waiting-library', file: 'waiting-room-3.jpeg' },
   { id: 'waiting-coffee-table', file: 'waiting-room-2.jpeg' },
@@ -32,7 +33,9 @@ export const PHOTOS = [
   { id: 'consultation-desk', file: 'consultation-room-2.jpeg', blur: [box(14, 66, 126, 164), box(238, 62, 118, 164)] },
   { id: 'consultation-nameplate', file: 'consultation-room-3.jpeg', blur: [box(0, 150, 52, 215)] },
   { id: 'xray-station', file: 'analysis-room-2.jpeg', crop: box(0, 150, 1200, 1300) },
-  { id: 'team-board', file: wa('9.25.25 PM'), crop: box(0, 220, 721, 840) },
+  // The doctor's portrait (framed certificates softened until unreadable) and a head-and-shoulders crop for small round avatars.
+  { id: 'dr-mounika', file: 'dr-mounika.png', blur: [{ ...box(0, 0, 42, 94), sigma: 3 }, { ...box(679, 112, 40, 108), sigma: 2 }] },
+  { id: 'dr-mounika-avatar', file: 'dr-mounika.png', crop: box(262, 212, 290, 290) },
   { id: 'tooth-art', file: wa('9.25.29 PM'), crop: box(346, 24, 1096, 1096) },
   { id: 'services-banner', file: wa('9.25.28 PM'), crop: box(170, 105, 1380, 575) },
 ];
@@ -42,7 +45,7 @@ async function build({ id, file, crop, blur = [] }) {
   let base = await sharp(src).rotate().toBuffer();
   if (blur.length) {
     const layers = await Promise.all(
-      blur.map(async (b) => ({ input: await sharp(base).extract(b).blur(16).toBuffer(), left: b.left, top: b.top })),
+      blur.map(async (b) => ({ input: await sharp(base).extract(b).blur(b.sigma ?? 16).toBuffer(), left: b.left, top: b.top })),
     );
     base = await sharp(base).composite(layers).toBuffer();
   }
@@ -63,4 +66,5 @@ if (!fs.existsSync(srcDir)) {
   process.exit(1);
 }
 fs.mkdirSync(outDir, { recursive: true });
-for (const p of PHOTOS) console.log(await build(p));
+const only = process.argv.slice(2);
+for (const p of PHOTOS.filter((x) => !only.length || only.includes(x.id))) console.log(await build(p));

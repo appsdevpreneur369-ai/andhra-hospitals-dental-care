@@ -24,7 +24,7 @@ describe('image loader (pre-generated variants, no runtime resizing)', () => {
   it('every page has its share image (npm run brand)', () => {
     const og = path.join(__dirname, '..', 'public/images/og');
     const wanted = [
-      ...['about', 'doctors', 'treatments', 'tooth-chart', 'gallery', 'education', 'faqs', 'book', 'contact', 'emergency'],
+      ...['about', 'treatments', 'tooth-chart', 'gallery', 'education', 'faqs', 'book', 'contact', 'emergency'],
       ...readJson('services.json').categories.map((c: { slug: string }) => `treatment-${c.slug}`),
       ...readJson('doctors.json').doctors.map((d: { slug: string }) => `doctor-${d.slug}`),
       ...fs.readdirSync(path.join(__dirname, '..', 'content/education')).map((f) => `guide-${f.replace(/\.md$/, '')}`),

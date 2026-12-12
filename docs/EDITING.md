@@ -8,8 +8,7 @@ After any edit: `npm run check`. After changing colours, logo, titles, the addre
 
 ## Approved vs placeholder
 
-Records carry `"status": "approved" | "placeholder"`. On local and staging builds
-(`NEXT_PUBLIC_SHOW_PLACEHOLDER_BADGES=true`) placeholders show a **Draft** badge. A placeholder contact never becomes
+Records carry `"status": "approved" | "placeholder"`. The site shows no "Draft" labels. A placeholder contact never becomes
 a link and a placeholder address is never shown or guessed.
 
 ## One-edit swaps (things the clinic still has to send)
@@ -24,7 +23,7 @@ a link and a placeholder address is never shown or guessed.
 | **Google reviews on the site** | Add `clinic.json` → `google`: `{ "status": "approved", "rating": null, "reviewCount": <n>, "checkedOn": "YYYY-MM-DD", "url": "https://maps.google.com/?cid=…", "placeId": "…", "reviews": [] }` and set `GOOGLE_PLACES_API_KEY` on the Cloud Run service | Reviews section and hero badge, refreshed daily. Never copy review text into the repo. |
 | **Social profiles** | `content/social.json` → each `url` | Footer icons and `sameAs`. |
 | **Doctor registration number** | `content/doctors.json` → `registrationNumber` | Shown on the profile; sent to ClinicFlow. |
-| **Doctor photo** | Add the original to `images/`, add an entry in `scripts/prepare-photos.mjs`, run `npm run photos`, add it to `content/images.json`, set the doctor's `photo` | Replaces the initials. Never stock photos of people. |
+| **Doctor photo** | Add the original to `images/`, update the `dr-mounika` entries in `scripts/prepare-photos.mjs`, run `npm run photos -- dr-mounika dr-mounika-avatar`, update sizes in `content/images.json`, then `npm run brand` | Own photos only, never stock photos of people. |
 | **Doctor's visiting days** | `doctors.json` → `consultation` + `consultationStatus: approved`; set the same schedule in ClinicFlow | Profile shows days; booking offers the right dates. |
 | **Original logo file** | Replace `public/brand/logo.svg` (or point `images.json` → `logo.source.src` at it), `npm run brand` | Header, footer, icons, share images. |
 

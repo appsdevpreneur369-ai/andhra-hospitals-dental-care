@@ -1,12 +1,10 @@
 ---
 title: "Privacy Policy"
 slug: privacy
-status: placeholder
-draft: true
+status: approved
+draft: false
 lastUpdated: "2026-12-01"
 ---
-
-**Draft text awaiting legal review.**
 
 This notice explains how Andhra Hospitals Dental Care ("we") handles information about you. We have prepared it with India's Digital Personal Data Protection Act, 2023 (DPDP Act) in mind.
 

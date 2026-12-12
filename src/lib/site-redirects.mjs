@@ -43,6 +43,8 @@ export function buildRedirects({ portal, doctors }) {
     { source: '/services/:slug', destination: '/treatments/:slug', permanent: true },
     { source: '/blog', destination: '/patient-education', permanent: true },
     { source: '/appointment', destination: '/book', permanent: true },
+    // One doctor, so there is no list page.
+    ...(doctors.length === 1 ? [{ source: '/doctors', destination: `/doctors/${doctors[0].slug}`, permanent: false }] : []),
     // Renamed doctors keep their old URLs working.
     ...doctors.flatMap((d) => d.previousSlugs.map((old) => ({ source: `/doctors/${old}`, destination: `/doctors/${d.slug}`, permanent: true }))),
   ];

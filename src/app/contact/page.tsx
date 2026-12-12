@@ -3,12 +3,10 @@ import { PageHeader } from '@/components/layout/PageHeader';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { VisitCard } from '@/components/sections/VisitCard';
 import { Icon, WhatsAppIcon } from '@/components/ui/Icon';
-import { DraftBadge } from '@/components/ui/primitives';
 import { getImage, siteClinic, sitePages } from '@/lib/content';
 import { webPageJsonLd } from '@/lib/jsonld';
 import { channels, directionsHref, generalWhatsappHref, mapsApproximate } from '@/lib/links';
 import { pageMetadata } from '@/lib/seo';
-import { SHOW_BADGES } from '@/lib/site';
 
 const p = sitePages.contact;
 export const metadata = pageMetadata({ path: '/contact', title: p.title, description: p.description, og: 'contact' });
@@ -81,11 +79,6 @@ export default function ContactPage() {
                   </a>
                 )}
               </div>
-              {SHOW_BADGES && c.email.status === 'placeholder' && (
-                <p className="mt-4 text-sm text-textSecondary">
-                  <DraftBadge status="placeholder" /> Clinic email and WhatsApp to be confirmed.
-                </p>
-              )}
             </div>
 
             <div className="on-dark rounded-brand bg-navy p-6 text-onDark sm:p-8">
@@ -106,7 +99,7 @@ export default function ContactPage() {
             <VisitCard />
             {directionsHref && mapsApproximate && (
               <p className="flex gap-2 text-sm text-textSecondary">
-                <Icon name="info" className="mt-0.5 h-4 w-4 shrink-0" /> The map shows the area; the clinic&apos;s exact pin will be added soon. <DraftBadge status={c.maps.status} />
+                <Icon name="info" className="mt-0.5 h-4 w-4 shrink-0" /> The map shows the area; the clinic&apos;s exact pin will be added soon.
               </p>
             )}
             <p className="text-sm text-textSecondary">Festival days may differ. Please call ahead on a holiday.</p>

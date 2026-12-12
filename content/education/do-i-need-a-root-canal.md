@@ -6,8 +6,8 @@ category: Root canals
 image: treatment-chair
 datePublished: "2026-12-01"
 reviewedBy: mounika
-reviewStatus: pending
-status: placeholder
+reviewStatus: reviewed
+status: approved
 readingMinutes: 3
 featured: true
 related: root-canal-treatment

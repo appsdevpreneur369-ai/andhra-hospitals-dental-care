@@ -5,9 +5,9 @@ description: "Crowns and bridges last longer with the right cleaning. How to bru
 category: Replacing teeth
 image: consultation-desk
 datePublished: "2026-12-01"
-reviewedBy: sushmitha
-reviewStatus: pending
-status: placeholder
+reviewedBy: mounika
+reviewStatus: reviewed
+status: approved
 readingMinutes: 3
 featured: false
 related: crowns-and-bridges

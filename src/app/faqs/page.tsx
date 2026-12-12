@@ -2,7 +2,7 @@ import { BookButton } from '@/components/booking/BookButton';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Icon } from '@/components/ui/Icon';
-import { Accordion, DraftBadge } from '@/components/ui/primitives';
+import { Accordion } from '@/components/ui/primitives';
 import { siteFaqs, sitePages } from '@/lib/content';
 import { faqJsonLd } from '@/lib/jsonld';
 import { channels } from '@/lib/links';
@@ -16,7 +16,7 @@ export default function FaqsPage() {
   return (
     <>
       <JsonLd data={faqJsonLd(siteFaqs.items)} />
-      <PageHeader title={p.h1!} intro={p.intro} crumbs={[{ name: 'FAQs', path: '/faqs' }]} badge={<DraftBadge status={siteFaqs.status} />} />
+      <PageHeader title={p.h1!} intro={p.intro} crumbs={[{ name: 'FAQs', path: '/faqs' }]} />
       <section className="section">
         <div className="container-site grid gap-12 lg:grid-cols-[1.6fr_1fr]">
           <div>

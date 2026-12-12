@@ -1,10 +1,10 @@
 # Pending tasks (yours): Andhra Hospitals Dental Care
 
-Updated 1 Dec 2026. Tick items as you go. "One-edit swap" steps for every clinic detail: `docs/EDITING.md`.
+Updated 11 Dec 2026. Tick items as you go. "One-edit swap" steps for every clinic detail: `docs/EDITING.md`.
 
 ## 1. Test staging and approve (or send changes)
 
-Staging address: in `docs/DEPLOYMENT.local.md` (kept out of the public repo). Draft badges mark unconfirmed content;
+Staging address: in `docs/DEPLOYMENT.local.md` (kept out of the public repo). All content is approved by the doctor (11 Dec);
 search engines are blocked on purpose.
 
 - [ ] **Phone (Android Chrome and, if possible, iPhone Safari):** home page, menu opens and closes, bottom bar
@@ -13,7 +13,7 @@ search engines are blocked on purpose.
 - [ ] **Tooth chart** (home and `/tooth-chart`): tap several teeth; name and numbers are right; a concern opens booking.
 - [ ] **Treatment tabs** on the home page; every treatment page.
 - [ ] **Gallery:** filters and enlarged photos. Check every photo is one you are happy to publish.
-- [ ] **Specialists:** names, qualifications and specialties are spelt as the clinic wants them.
+- [ ] **Our Doctor:** Dr. Mounika's photo, name, qualification and title ("Clinic Owner & Lead Dentist") are right.
 - [ ] **Call links** dial +91 88864 17272.
 - [ ] **Booking:** until section 2 is done, staging shows "Online booking is not available right now" with a Call
       button. That is expected.
@@ -22,7 +22,7 @@ search engines are blocked on purpose.
 
 ### After booking is connected (section 2)
 
-- [ ] Book from the home popup with your own mobile (OTP `123456` on staging) → "Your appointment is confirmed".
+- [ ] Book from the home popup with your own mobile (OTP `123456` on staging) → "Your appointment at Andhra Hospitals Dental Care is confirmed".
 - [ ] The appointment appears in the clinic admin with the right doctor and the note (tooth number if used).
 - [ ] Book the same time again → "that time was just taken".
 - [ ] WhatsApp confirmation, reminder, thank-you and review request (needs WhatsApp switched on for staging, your call).
@@ -47,11 +47,11 @@ search engines are blocked on purpose.
 | High | Original logo file (vector or large PNG) | The site uses a redraw from the banner photo |
 | High | Each specialist's visiting days and hours, appointment length | Booking currently assumes all four, Mon–Sat, 20 minutes |
 | High | Sunday: closed? After-hours emergency cover? | Shown as closed; only printed hours are promised |
-| High | Confirm dentures, teeth whitening, check-ups/children's dentistry; anything missing (e.g. gum treatment, fillings, X-ray) | Three pages are marked Draft |
-| Medium | Doctor photos (with each doctor's consent), registration numbers, years of experience | Trust and Google's health-content standards |
+| Low | Anything missing from the treatment list (e.g. gum treatment, fillings, X-ray) | Dentures, whitening and check-ups were approved on 11 Dec |
+| Medium | Dr. Mounika's registration number and years of experience | Trust and Google's health-content standards |
 | Medium | Clinic e-mail, Instagram/Facebook/YouTube links | Contact options and `sameAs` |
 | Medium | A dentist reviews the 6 health guides and the treatment pages | Mark `reviewStatus: reviewed` |
-| Medium | Clinic's lawyer reviews privacy, terms, disclaimer, cookies; name a grievance contact | Pages are marked Draft |
+| Medium | Clinic's lawyer reviews privacy, terms, disclaimer, cookies; name a grievance contact | Approved by the doctor on 11 Dec; a legal check is still advisable |
 | Low | Higher-resolution photos, a team photo, a short clinic video | Sharper hero and gallery |
 | Check | Relationship to "Andhra Hospitals": permission to use the name and logo on the web | Avoids a brand complaint later |
 

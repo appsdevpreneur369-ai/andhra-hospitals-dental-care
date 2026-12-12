@@ -135,7 +135,7 @@ export function ToothChart({ concerns, compact }: { concerns: ChartConcern[]; co
               <Icon name="tooth" className="h-8 w-8" />
             </span>
             <p className="mt-4 font-heading text-2xl">Choose a tooth</p>
-            <p className="mx-auto mt-2 max-w-xs text-textSecondary">Tap any tooth to see its name, what it does and which specialist looks after it.</p>
+            <p className="mx-auto mt-2 max-w-xs text-textSecondary">Tap any tooth to see its name, what it does and which treatment can help.</p>
           </div>
         )}
         <p className="mt-4 border-t border-border pt-3 text-sm text-textSecondary">Pain can be felt in a different tooth from the one causing it. An examination confirms the source.</p>

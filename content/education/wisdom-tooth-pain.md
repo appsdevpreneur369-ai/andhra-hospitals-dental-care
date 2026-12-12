@@ -5,9 +5,9 @@ description: "Why wisdom teeth hurt, what an impacted tooth is, when it can stay
 category: Oral surgery
 image: xray-station
 datePublished: "2026-12-01"
-reviewedBy: rajasatish
-reviewStatus: pending
-status: placeholder
+reviewedBy: mounika
+reviewStatus: reviewed
+status: approved
 readingMinutes: 3
 featured: false
 related: tooth-extraction

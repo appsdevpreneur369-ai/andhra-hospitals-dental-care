@@ -2,7 +2,6 @@ import { PageHeader } from '@/components/layout/PageHeader';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { EmergencyLine } from '@/components/sections/EmergencyLine';
 import { Icon } from '@/components/ui/Icon';
-import { DraftBadge } from '@/components/ui/primitives';
 import { siteEmergency, sitePages } from '@/lib/content';
 import { webPageJsonLd } from '@/lib/jsonld';
 import { channels } from '@/lib/links';
@@ -17,7 +16,7 @@ export default function EmergencyPage() {
   return (
     <>
       <JsonLd data={webPageJsonLd('MedicalWebPage', '/emergency', p.title, p.description)} />
-      <PageHeader title={e.title} intro={e.lead} crumbs={[{ name: 'Dental emergency', path: '/emergency' }]} badge={<DraftBadge status={e.status} />}>
+      <PageHeader title={e.title} intro={e.lead} crumbs={[{ name: 'Dental emergency', path: '/emergency' }]}>
         <div className="mt-6 flex flex-wrap gap-3">
           {channels.call && (
             <a href={channels.call.href} className="btn-cta">

@@ -1,12 +1,10 @@
 ---
 title: "Terms of Use"
 slug: terms
-status: placeholder
-draft: true
+status: approved
+draft: false
 lastUpdated: "2026-12-01"
 ---
-
-**Draft text awaiting legal review.**
 
 By using this website you accept the terms below.
 

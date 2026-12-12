@@ -88,7 +88,7 @@ const fresh = async (viewport = { width: 1280, height: 900 }, quiet = true) => {
   await ctx.close();
 }
 
-// 2) Tooth chart: the tooth travels with the booking, to the right specialist.
+// 2) Tooth chart: the tooth travels with the booking, as a booking note.
 {
   const { ctx, page } = await fresh();
   await page.goto(`${base}/tooth-chart`, { waitUntil: 'load' });
@@ -98,12 +98,11 @@ const fresh = async (viewport = { width: 1280, height: 900 }, quiet = true) => {
   await page.waitForSelector('[role=dialog]');
   await wait(2500);
   const head = await text(page, '[role=dialog]');
-  t.check('tooth chart opens booking with the concern filled in (single surgeon → no doctor step)', /Pick a day/i.test(head) && !/Choose your doctor/i.test(head), head.slice(0, 200));
+  t.check('tooth chart opens booking with the concern filled in (no doctor step)', /Pick a day/i.test(head) && !/Choose your doctor/i.test(head), head.slice(0, 200));
   const r = await walk(page, '2-tooth');
   const sent = (await log()).filter((x) => x.path === 'appointments/guest-book').at(-1)?.body;
-  const { doctors } = { doctors: readContent('doctors.json').doctors };
-  const satish = doctors.findIndex((d) => d.id === 'rajasatish');
-  t.check('wisdom-tooth booking reaches the oral surgeon and names the tooth', /confirmed/i.test(r.heading ?? '') && sent?.doctorId?.endsWith(String(satish)) && /tooth 32, FDI 48/.test(sent?.notes ?? ''), sent);
+  t.check('wisdom-tooth booking is sent with a doctor and names the tooth', /confirmed/i.test(r.heading ?? '') && !!sent?.doctorId && /tooth 32, FDI 48/.test(sent?.notes ?? ''), sent);
+  t.check('confirmation names the clinic, not the doctor', /appointment at Andhra Hospitals Dental Care is confirmed/i.test(r.heading ?? '') && !/Mounika/.test(r.heading ?? ''), r.heading);
   await ctx.close();
 }
 async function click2(page, sel, label) {
@@ -124,30 +123,26 @@ async function click2(page, sel, label) {
   t.check('email on another account → offers sign-in or booking without email', /already has a patient account/i.test(taken.error ?? ''), taken);
   if (await page.$('[data-testid=email-conflict-no-email]')) {
     await page.click('[data-testid=email-conflict-no-email]');
-    await page.waitForSelector('main ::-p-text(Your appointment is confirmed)', { timeout: 20000 }).catch(() => null);
+    await page.waitForSelector('main ::-p-text(is confirmed)', { timeout: 20000 }).catch(() => null);
     t.check('"Book without email" completes the booking', /confirmed/i.test(await text(page, 'main')));
   } else t.check('"Book without email" completes the booking', false, 'button not shown');
   await ctx.close();
 }
 
-// 4) Routing: one specialist skips the doctor step, two specialists ask.
+// 4) One doctor: no "choose your doctor" step, from a concern or from the doctor's page.
 {
   const { ctx, page } = await fresh();
-  await page.goto(`${base}/book?problem=crooked-teeth`, { waitUntil: 'load' });
+  await page.goto(`${base}/book?problem=missing-teeth`, { waitUntil: 'load' });
   await page.waitForSelector('main ::-p-text(Pick a day)', { timeout: 20000 }).catch(() => null);
   let body = await text(page, 'main');
-  t.check('braces concern goes straight to the day with Dr. K. Jyothsna', /Pick a day/i.test(body) && !/Choose your doctor/i.test(body));
-  await page.goto(`${base}/book?problem=missing-teeth`, { waitUntil: 'load' });
-  await wait(3000);
-  body = await text(page, 'main');
-  t.check('missing tooth offers the prosthodontist or the surgeon', body.includes('Dr. N. Sushmitha') && body.includes('Dr. P. Raja Satish'), body.slice(0, 300));
-  await page.goto(`${base}/doctors/dr-k-jyothsna`, { waitUntil: 'load' });
+  t.check('a concern goes straight to the day', /Pick a day/i.test(body) && !/Choose your doctor/i.test(body), body.slice(0, 250));
+  await page.goto(`${base}/doctors/dr-k-mounika`, { waitUntil: 'load' });
   await wait(1000);
-  await click(page, 'Book with Dr. Jyothsna', 'main');
+  await click(page, 'Book with Dr. Mounika', 'main');
   await page.waitForSelector('[role=dialog]');
   await wait(2500);
   body = await text(page, '[role=dialog]');
-  t.check('doctor page books with that specialist, skipping the doctor step', /With Dr\. K\. Jyothsna/.test(body) && !/Choose your doctor/i.test(body), body.slice(0, 250));
+  t.check('doctor page opens booking at the day step', /Pick a day/i.test(body) && !/Choose your doctor/i.test(body), body.slice(0, 250));
   await ctx.close();
 }
 

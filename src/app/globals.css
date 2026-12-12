@@ -101,6 +101,8 @@
   .hero-veil-mobile { background: linear-gradient(180deg, rgb(var(--c-navy) / .12) 0%, rgb(var(--c-navy) / .4) 45%, rgb(var(--c-navy) / .94) 80%, rgb(var(--c-navy)) 100%); }
   .glass-card { background: rgb(var(--c-navy) / .78); backdrop-filter: blur(20px) saturate(1.2); -webkit-backdrop-filter: blur(20px) saturate(1.2); border: 1px solid rgb(255 255 255 / .16); }
   .glass-dark { background: rgb(255 255 255 / .09); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgb(255 255 255 / .16); }
+  /* The doctor portrait: a soft dental arch. */
+  .arch-frame { border-radius: 46% 46% 1.75rem 1.75rem / 30% 30% 1.75rem 1.75rem; }
   .bg-hero { background-image: radial-gradient(60% 70% at 85% 10%, rgb(var(--c-sage) / 0.75), transparent 70%), radial-gradient(45% 55% at 0% 100%, rgb(var(--c-goldSoft)), transparent 70%); }
   .bg-dots { background-image: radial-gradient(rgb(var(--c-primary) / 0.16) 1.5px, transparent 1.5px); background-size: 18px 18px; }
   .bg-glow { background-image: radial-gradient(70% 80% at 100% 0%, rgb(var(--c-primary) / 0.45), transparent 70%), radial-gradient(40% 60% at 0% 100%, rgb(var(--c-gold) / 0.10), transparent 70%); }

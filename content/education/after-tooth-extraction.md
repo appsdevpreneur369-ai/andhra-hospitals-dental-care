@@ -5,9 +5,9 @@ description: "What to do on the day and the week after a tooth is removed: stopp
 category: Oral surgery
 image: treatment-room-side
 datePublished: "2026-12-01"
-reviewedBy: rajasatish
-reviewStatus: pending
-status: placeholder
+reviewedBy: mounika
+reviewStatus: reviewed
+status: approved
 readingMinutes: 3
 featured: true
 related: tooth-extraction

@@ -37,3 +37,5 @@ docs/seo-reports/**/*.report.json
 *.log
 logs/
 __pycache__/
+# unprocessed doctor photo (the site uses the prepared copy, public/images/photos/dr-mounika.jpg)
+/public/images/photos/doctor/

@@ -14,7 +14,7 @@ the ClinicFlow load balancer, certificates or DNS while deploying this site.
 | Service | `ahdc-frontend-staging`, 256 MiB, 1 CPU, min 0 / max 2 instances, public, port 3000 |
 | Image | `<region>-docker.pkg.dev/<project>/<repository>/ahdc-frontend:<git sha>` |
 | Indexing | Blocked three ways (`robots.txt`, meta robots, `X-Robots-Tag`) |
-| Draft badges | Shown |
+| Draft badges | None (removed 11 Dec 2026) |
 
 ```bash
 npm run check && npm run qa                      # must pass

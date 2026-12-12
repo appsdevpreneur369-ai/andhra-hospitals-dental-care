@@ -1,12 +1,10 @@
 ---
 title: "Medical Disclaimer"
 slug: disclaimer
-status: placeholder
-draft: true
+status: approved
+draft: false
 lastUpdated: "2026-12-01"
 ---
-
-**Draft text awaiting legal review.**
 
 Everything on this website, including treatment pages, the tooth chart and health guides, is general information.
 
@@ -16,7 +14,7 @@ Only a qualified dentist who has examined you can diagnose a problem or advise o
 
 ## The tooth chart
 
-The chart helps you name a tooth and find the relevant specialist. Pain is often felt in a different tooth from the one causing it, so an examination is still needed.
+The chart helps you name a tooth and find the relevant treatment. Pain is often felt in a different tooth from the one causing it, so an examination is still needed.
 
 ## Health guides
 

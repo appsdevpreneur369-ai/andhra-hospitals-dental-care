@@ -54,9 +54,9 @@
     },
     "waiting-tooth-chart": {
       "src": "/images/photos/waiting-tooth-chart.jpg",
-      "width": 1200,
+      "width": 990,
       "height": 1600,
-      "alt": "Sofa in front of a frosted glass wall showing a numbered tooth chart and the team board",
+      "alt": "Sofa in front of a frosted glass wall showing a numbered tooth chart",
       "status": "approved",
       "objectPosition": "50% 50%"
     },
@@ -125,11 +125,19 @@
       "alt": "Handheld dental X-ray unit on a cabinet beside a tooth chart",
       "status": "approved"
     },
-    "team-board": {
-      "src": "/images/photos/team-board.jpg",
-      "width": 721,
-      "height": 840,
-      "alt": "Clinic team board listing Dr. K. Mounika, Dr. P. Raja Satish, Dr. K. Jyothsna and Dr. N. Sushmitha",
+    "dr-mounika": {
+      "src": "/images/photos/dr-mounika.jpg",
+      "width": 791,
+      "height": 816,
+      "alt": "Dr. K. Mounika, endodontist, smiling at the consultation desk of Andhra Hospitals Dental Care",
+      "status": "approved",
+      "objectPosition": "50% 35%"
+    },
+    "dr-mounika-avatar": {
+      "src": "/images/photos/dr-mounika-avatar.jpg",
+      "width": 290,
+      "height": 290,
+      "alt": "Portrait of Dr. K. Mounika, endodontist",
       "status": "approved"
     },
     "tooth-art": {

@@ -1,12 +1,10 @@
 ---
 title: "Cookie Policy"
 slug: cookies
-status: placeholder
-draft: true
+status: approved
+draft: false
 lastUpdated: "2026-12-01"
 ---
-
-**Draft text awaiting legal review.**
 
 ## What this site stores
 
@@ -20,4 +18,4 @@ This website sets no advertising or analytics cookies. The only thing saved is a
 
 ## Your control
 
-You can clear or block browser storage in your browser settings. The website keeps working; the booking pop-up may simply appear again.
+You can clear or block browser storage in your browser settings. The website keeps working; the booking pop-up may simply appear again. Questions about this policy can be asked at the clinic or by phone.

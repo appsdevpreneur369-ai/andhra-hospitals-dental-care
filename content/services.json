@@ -1,5 +1,5 @@
 {
-  "_note": "Treatment pages (URL /treatments/<slug>). 'approved' = the service is printed on the clinic's banner/signboard (braces, aligners, root canal, implants, extractions) or is the field of a doctor on the team board. 'placeholder' = shown on a waiting-room leaflet or typical for such a clinic but not yet confirmed (Draft badge on staging). Visit counts are typical ranges and always say 'usually'. Prices are never published.",
+  "_note": "Treatment pages (URL /treatments/<slug>). All treatments approved by the doctor (11 Dec 2026). Visit counts are typical ranges and always say 'usually'. Prices are never published.",
   "priceNote": "Every mouth is different, so the fee is set after the examination. Your plan, expected sittings and charges are shared first, and work begins only when you agree.",
   "categories": [
     {
@@ -46,15 +46,15 @@
       "shortTitle": "Braces",
       "icon": "braces",
       "image": "services-banner",
-      "doctors": ["jyothsna"],
+      "doctors": ["mounika"],
       "tagline": "Straighten, align and balance your bite.",
-      "short": "Metal and ceramic braces planned and adjusted by an orthodontist, for teenagers and adults.",
+      "short": "Metal and ceramic braces, planned and adjusted step by step, for teenagers and adults.",
       "intro": [
         "Braces are small brackets bonded to the teeth and joined by a wire. Gentle, steady pressure from that wire moves teeth into better positions over a period of months, which straightens the smile and can improve how the teeth meet.",
-        "They suit a wide range of problems, including crowding, gaps, forward front teeth and bite irregularities. Because they stay on the teeth, they work all day without relying on you to wear anything. An orthodontist plans the movement and reviews it at regular visits."
+        "They suit a wide range of problems, including crowding, gaps, forward front teeth and bite irregularities. Because they stay on the teeth, they work all day without relying on you to wear anything. The movement is planned in advance and reviewed at regular visits."
       ],
       "steps": [
-        { "title": "Orthodontic assessment", "text": "Teeth, bite and face are examined, with photographs and X-rays where needed." },
+        { "title": "Bite assessment", "text": "Teeth, bite and face are examined, with photographs and X-rays where needed." },
         { "title": "Plan and choice", "text": "You compare metal and ceramic options, the expected duration and the fee." },
         { "title": "Fitting", "text": "Brackets are bonded and the first wire placed. Nothing is drilled to fit braces." },
         { "title": "Reviews and retainers", "text": "Regular adjustments move the teeth; a retainer afterwards holds the result." }
@@ -67,13 +67,13 @@
       ],
       "faqs": [
         { "q": "What is the right age for braces?", "a": "Many people start between about 11 and 15, when most adult teeth are through, but healthy teeth and gums can be moved at any adult age. An early check around age seven helps spot problems in time." },
-        { "q": "How long does treatment take?", "a": "Commonly between one and two years, depending on how far the teeth need to move. The orthodontist gives an estimate after the assessment." },
+        { "q": "How long does treatment take?", "a": "Commonly between one and two years, depending on how far the teeth need to move. You are given an estimate after the assessment." },
         { "q": "Will braces hurt?", "a": "Teeth usually feel sore for a few days after fitting and after some adjustments. Soft food and the wax we provide for rubbing spots help." },
         { "q": "What should I avoid eating?", "a": "Hard, sticky and chewy foods can break brackets or bend wires. Cut firm fruit into pieces and skip toffees, ice cubes and hard nuts." }
       ],
       "seo": {
-        "title": "Braces & Orthodontist{{inCity}}",
-        "description": "Metal and ceramic braces planned by an MDS orthodontist at Andhra Hospitals Dental Care{{inCity}}. Ages, duration, reviews and care explained."
+        "title": "Dental Braces{{inCity}}",
+        "description": "Metal and ceramic braces for teenagers and adults at Andhra Hospitals Dental Care{{inCity}}. Ages, duration, reviews and care explained."
       }
     },
     {
@@ -83,15 +83,15 @@
       "shortTitle": "Aligners",
       "icon": "aligner",
       "image": "services-banner",
-      "doctors": ["jyothsna"],
+      "doctors": ["mounika"],
       "tagline": "Straighter teeth with trays few people notice.",
-      "short": "Nearly invisible, removable trays that move teeth step by step, planned by an orthodontist.",
+      "short": "Nearly invisible, removable trays that move your teeth into place step by step.",
       "intro": [
         "Clear aligners are thin transparent trays made to fit your teeth. Each set in the series is slightly different from the last, so wearing them in order moves the teeth gradually towards the planned position.",
-        "You take them out to eat and to brush, which many adults and college students prefer. They only work while they are in your mouth, so they suit people who will wear them for most of the day. An orthodontist first checks whether your case is suitable."
+        "You take them out to eat and to brush, which many adults and college students prefer. They only work while they are in your mouth, so they suit people who will wear them for most of the day. Your bite is checked first to see whether your case is suitable."
       ],
       "steps": [
-        { "title": "Suitability check", "text": "The orthodontist examines your bite and says whether aligners, or braces, will serve you better." },
+        { "title": "Suitability check", "text": "Your bite is examined and you hear whether aligners, or braces, will serve you better." },
         { "title": "Records and planning", "text": "Impressions or scans are taken and the tooth movements are planned tray by tray." },
         { "title": "Wear and change", "text": "Trays are usually worn 20–22 hours a day and changed on the schedule you are given." },
         { "title": "Hold the result", "text": "A retainer keeps the teeth in place once the series is complete." }
@@ -109,7 +109,7 @@
       ],
       "seo": {
         "title": "Clear Aligners{{inCity}}",
-        "description": "Clear aligners planned by an MDS orthodontist at Andhra Hospitals Dental Care{{inCity}}: who they suit, daily wear, cleaning and booking."
+        "description": "Removable clear aligners at Andhra Hospitals Dental Care{{inCity}}: who they suit, daily wear, cleaning and booking."
       }
     },
     {
@@ -119,12 +119,12 @@
       "shortTitle": "Implants",
       "icon": "implant",
       "image": "treatment-room-wide",
-      "doctors": ["rajasatish", "sushmitha"],
+      "doctors": ["mounika"],
       "tagline": "A fixed replacement that stands on its own root.",
-      "short": "Missing teeth replaced with implants, placed by an oral surgeon and completed by a prosthodontist.",
+      "short": "Missing teeth replaced with implants that look and work like your own.",
       "intro": [
         "A dental implant is a small titanium post set into the jawbone where a tooth is missing. Over the following weeks the bone grows closely around it, and it then carries a crown, a bridge or a denture much as a natural root would.",
-        "Because it does not lean on the neighbouring teeth, those teeth do not have to be trimmed. Here two specialists share the work: an oral and maxillofacial surgeon places the implant, and a prosthodontist designs the tooth that goes on top."
+        "Because it does not lean on the neighbouring teeth, those teeth do not have to be trimmed. The work is planned in two stages: the implant is placed first, and the tooth on top is designed once it has healed."
       ],
       "steps": [
         { "title": "Assessment", "text": "Bone, gums, bite and general health are checked, with X-rays or a 3D scan where needed." },
@@ -145,7 +145,7 @@
       ],
       "seo": {
         "title": "Dental Implants{{inCity}}",
-        "description": "Dental implants by an oral surgeon and a prosthodontist at Andhra Hospitals Dental Care{{inCity}}. Suitability, healing time and steps explained."
+        "description": "Dental implants for missing teeth at Andhra Hospitals Dental Care{{inCity}}. Suitability, healing time and steps explained."
       }
     },
     {
@@ -155,12 +155,12 @@
       "shortTitle": "Extractions",
       "icon": "surgery",
       "image": "treatment-room-side",
-      "doctors": ["rajasatish"],
-      "tagline": "Careful removal, with a surgeon for the hard cases.",
-      "short": "Simple and surgical extractions, including impacted wisdom teeth, by an oral and maxillofacial surgeon.",
+      "doctors": ["mounika"],
+      "tagline": "Careful removal, with clear aftercare.",
+      "short": "Simple and surgical extractions, including impacted wisdom teeth.",
       "intro": [
         "Keeping your own tooth is the first choice, but some teeth are too broken, loose or infected to save, and some wisdom teeth never come through properly. Removing them stops repeated pain and protects the teeth next door.",
-        "An oral and maxillofacial surgeon handles surgical cases here. Your medical history and medicines are reviewed first, the area is numbed, and you are given written instructions for the days that follow."
+        "Your medical history and medicines are reviewed first, the area is numbed, and you are given written instructions for the days that follow."
       ],
       "steps": [
         { "title": "Examine and X-ray", "text": "The position of the roots and nearby nerves is checked before anything is planned." },
@@ -175,13 +175,13 @@
       ],
       "faqs": [
         { "q": "Do all wisdom teeth need to come out?", "a": "No. A wisdom tooth that has come through straight, can be cleaned and causes no trouble can usually stay. Removal is advised for repeated infection, decay or harm to the next tooth." },
-        { "q": "What if I take blood thinners?", "a": "Tell us before the appointment and do not stop any medicine on your own. The surgeon may speak to your doctor about timing." },
+        { "q": "What if I take blood thinners?", "a": "Tell us before the appointment and do not stop any medicine on your own. We may speak to your doctor about timing." },
         { "q": "When can I eat?", "a": "Once the numbness has worn off, start with cool, soft food and chew on the other side. Avoid straws, smoking and vigorous rinsing on the first day." },
         { "q": "What is a dry socket?", "a": "It is a painful delay in healing when the clot is lost, usually a few days after removal. Call the clinic; it can be dressed to ease the pain." }
       ],
       "seo": {
         "title": "Wisdom Tooth Removal{{inCity}}",
-        "description": "Tooth extraction and wisdom tooth surgery by an oral and maxillofacial surgeon at Andhra Hospitals Dental Care{{inCity}}. Steps and aftercare."
+        "description": "Tooth extraction and wisdom tooth removal at Andhra Hospitals Dental Care{{inCity}}. Steps and aftercare."
       }
     },
     {
@@ -191,12 +191,12 @@
       "shortTitle": "Crowns & bridges",
       "icon": "crown",
       "image": "consultation-desk",
-      "doctors": ["sushmitha"],
+      "doctors": ["mounika"],
       "tagline": "Strength for weak teeth, and gaps closed for good.",
-      "short": "Custom crowns for damaged teeth and fixed bridges for missing ones, designed by a prosthodontist.",
+      "short": "Custom crowns for damaged teeth and fixed bridges for missing ones.",
       "intro": [
         "A crown fits over an entire tooth. It restores form and bite strength to teeth weakened by cracks, heavy fillings, decay or root treatment. A bridge uses crowns on the teeth either side of a gap to carry a replacement tooth between them.",
-        "Both are fixed: you clean them like natural teeth and do not take them out. A prosthodontist chooses the material with you, matches the shade and checks the bite before cementing."
+        "Both are fixed: you clean them like natural teeth and do not take them out. The material is chosen with you, the shade is matched and the bite is checked before cementing."
       ],
       "steps": [
         { "title": "Plan", "text": "The supporting teeth and gums are checked and materials and shade are discussed." },
@@ -210,28 +210,28 @@
         { "slug": "bridge", "title": "Fixed bridge", "summary": "Replaces one or more missing teeth using the neighbouring teeth for support.", "visits": "Usually 2–3 visits" }
       ],
       "faqs": [
-        { "q": "Which crown material is best?", "a": "It depends on the tooth, your bite and how much appearance matters there. The prosthodontist explains the strengths and the fee of each option." },
+        { "q": "Which crown material is best?", "a": "It depends on the tooth, your bite and how much appearance matters there. We explain the strengths and the fee of each option." },
         { "q": "Can a crowned tooth still decay?", "a": "Yes, at the edge where the crown meets the tooth. Brushing and cleaning between the teeth protect that line." },
         { "q": "Bridge or implant?", "a": "A bridge is quicker and avoids surgery but needs the neighbouring teeth to be trimmed. An implant stands alone but takes longer and needs enough bone." }
       ],
       "seo": {
         "title": "Dental Crowns & Bridges{{inCity}}",
-        "description": "Tooth-coloured crowns and fixed bridges designed by an MDS prosthodontist at Andhra Hospitals Dental Care{{inCity}}. Materials, visits and care."
+        "description": "Tooth-coloured crowns and fixed bridges at Andhra Hospitals Dental Care{{inCity}}. Materials, visits and care."
       }
     },
     {
       "slug": "dentures",
-      "status": "placeholder",
+      "status": "approved",
       "title": "Dentures",
       "shortTitle": "Dentures",
       "icon": "denture",
       "image": "waiting-library",
-      "doctors": ["sushmitha"],
+      "doctors": ["mounika"],
       "tagline": "Eat, speak and smile with confidence again.",
       "short": "Complete and partial dentures made to fit comfortably, with adjustments until they settle.",
       "intro": [
         "Dentures are removable replacement teeth. A partial denture fills several gaps while your remaining teeth stay; a complete denture replaces every tooth in the upper or lower jaw.",
-        "A good fit comes from careful records and from follow-up. A prosthodontist takes impressions, tries the teeth in wax so you can see them, and adjusts any sore spots after delivery."
+        "A good fit comes from careful records and from follow-up. Impressions are taken, the teeth are tried in wax so you can see them, and any sore spots are adjusted after delivery."
       ],
       "steps": [
         { "title": "Assessment", "text": "Gums, ridges and any remaining teeth are examined." },
@@ -251,12 +251,12 @@
       ],
       "seo": {
         "title": "Dentures{{inCity}}",
-        "description": "Complete and partial dentures fitted by an MDS prosthodontist at Andhra Hospitals Dental Care{{inCity}}. Fitting steps, adjustment and care."
+        "description": "Complete and partial dentures at Andhra Hospitals Dental Care{{inCity}}. Fitting steps, adjustment and care."
       }
     },
     {
       "slug": "teeth-whitening",
-      "status": "placeholder",
+      "status": "approved",
       "title": "Teeth Whitening",
       "shortTitle": "Whitening",
       "icon": "sparkles",
@@ -291,7 +291,7 @@
     },
     {
       "slug": "check-ups-and-cleaning",
-      "status": "placeholder",
+      "status": "approved",
       "title": "Check-ups, Cleaning & Children's Visits",
       "shortTitle": "Check-ups",
       "icon": "shield-check",

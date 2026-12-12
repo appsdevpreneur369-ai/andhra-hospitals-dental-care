@@ -2,7 +2,7 @@
   "header": [
     { "label": "Home", "href": "/" },
     { "label": "Treatments", "href": "/treatments" },
-    { "label": "Specialists", "href": "/doctors" },
+    { "label": "Our Doctor", "href": "/doctors/dr-k-mounika" },
     { "label": "Tooth chart", "href": "/tooth-chart" },
     { "label": "Gallery", "href": "/gallery" },
     { "label": "About", "href": "/about" },
@@ -37,7 +37,7 @@
       "title": "Clinic",
       "links": [
         { "label": "About us", "href": "/about" },
-        { "label": "Our specialists", "href": "/doctors" },
+        { "label": "Our doctor", "href": "/doctors/dr-k-mounika" },
         { "label": "Gallery", "href": "/gallery" },
         { "label": "Contact & timings", "href": "/contact" },
         { "label": "Privacy policy", "href": "/privacy" },

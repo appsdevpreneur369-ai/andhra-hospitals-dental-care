@@ -9,13 +9,14 @@ const axeSource = fs.readFileSync(path.join(root, 'node_modules/axe-core/axe.min
 const t = checker();
 const browser = await launch();
 
-async function axe(page, label) {
+/** `scope`: audit only this element (a modal covers the page behind it, which is audited on its own). */
+async function axe(page, label, scope) {
   // Evaluated over the DevTools protocol, so the site's Content-Security-Policy does not block it.
   await page.evaluate(axeSource);
-  const violations = await page.evaluate(async () => {
-    const r = await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'] });
+  const violations = await page.evaluate(async (sel) => {
+    const r = await window.axe.run(sel ? document.querySelector(sel) : document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'] });
     return r.violations.map((v) => `${v.impact} ${v.id}: ${v.nodes.slice(0, 3).map((n) => n.target.join(' ')).join(', ')}`);
-  });
+  }, scope);
   t.check(`axe ${label}`, !violations.length, violations.join(' | '));
 }
 
@@ -36,7 +37,7 @@ for (const [w, h] of [[390, 800], [1280, 900]]) {
   await page.click(w < 768 ? 'nav[aria-label="Quick actions"] button[aria-haspopup=dialog]' : 'header button[aria-haspopup=dialog]');
   await page.waitForSelector('[role=dialog]');
   await wait(2500);
-  await axe(page, `booking dialog @${w}`);
+  await axe(page, `booking dialog @${w}`, '[role=dialog]');
   await page.keyboard.press('Escape');
   if (w < 1280) {
     await page.click('button[aria-controls=mobile-menu]');

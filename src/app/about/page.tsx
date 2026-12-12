@@ -1,13 +1,13 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { BookButton } from '@/components/booking/BookButton';
-import { DoctorCard } from '@/components/cards';
+import { DoctorFeature } from '@/components/doctor';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { GoogleBadge } from '@/components/sections/GoogleReviews';
 import { Icon } from '@/components/ui/Icon';
-import { DraftBadge, SectionHead, SectionHeadRow } from '@/components/ui/primitives';
-import { getImage, siteAbout, siteDoctors, sitePages, sitePlan } from '@/lib/content';
+import { SectionHead } from '@/components/ui/primitives';
+import { getImage, siteAbout, sitePages, sitePlan } from '@/lib/content';
 import { contentReviews } from '@/lib/google-reviews';
 import { webPageJsonLd } from '@/lib/jsonld';
 import { patientBenefits } from '@/lib/plan';
@@ -25,7 +25,7 @@ export default function AboutPage() {
   return (
     <>
       <JsonLd data={webPageJsonLd('AboutPage', '/about', p.title, p.description)} />
-      <PageHeader title={p.h1!} intro={p.intro} image={getImage(a.headerImage)} crumbs={[{ name: 'About', path: '/about' }]} badge={<DraftBadge status={a.status} />}>
+      <PageHeader title={p.h1!} intro={p.intro} image={getImage(a.headerImage)} crumbs={[{ name: 'About', path: '/about' }]}>
         <div className="mt-7 flex flex-wrap gap-3">
           <BookButton className="btn-cta">
             <Icon name="calendar-check" className="h-4 w-4" /> Book appointment
@@ -54,16 +54,9 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section bg-surfaceAlt" aria-labelledby="team">
+      <section className="section overflow-hidden bg-surfaceAlt" aria-labelledby="team">
         <div className="container-site">
-          <SectionHeadRow eyebrow="Our team" title="The specialists you will meet" id="team" href="/doctors" link="Full profiles" />
-          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {siteDoctors.map((d) => (
-              <li key={d.id}>
-                <DoctorCard d={d} />
-              </li>
-            ))}
-          </ul>
+          <DoctorFeature eyebrow="Meet your doctor" id="team" />
         </div>
       </section>
 

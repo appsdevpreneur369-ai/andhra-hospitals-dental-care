@@ -1,3 +1,4 @@
+import { DoctorMini } from '@/components/doctor';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Icon } from '@/components/ui/Icon';
@@ -23,6 +24,7 @@ export default function BookPage() {
             <BookPageWizard />
           </div>
           <aside className="space-y-5">
+            <DoctorMini />
             <div className="card p-6 shadow-soft">
               <h2 className="text-xl">Clinic hours</h2>
               <OpenStatus hours={siteClinic.hours.days} timeZone={siteClinic.timezone} className="mt-2" />

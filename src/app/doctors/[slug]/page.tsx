@@ -5,13 +5,12 @@ import { ArticleCard } from '@/components/cards';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { Icon } from '@/components/ui/Icon';
-import { DraftBadge, Monogram } from '@/components/ui/primitives';
+import { DoctorPortrait } from '@/components/doctor';
 import { articles, categories, getDoctor, siteDoctors } from '@/lib/content';
 import { DAY_SHORT, formatSession } from '@/lib/hours';
 import { physicianJsonLd } from '@/lib/jsonld';
 import { channels } from '@/lib/links';
 import { pageMetadata } from '@/lib/seo';
-import { SHOW_BADGES } from '@/lib/site';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => siteDoctors.map((d) => ({ slug: d.slug }));
@@ -22,7 +21,7 @@ export async function generateMetadata({ params }: PageProps<'/doctors/[slug]'>)
   return pageMetadata({
     path: `/doctors/${d.slug}`,
     title: `${d.displayName}, ${d.titleSpecialty}{{inCity}}`,
-    description: `${d.displayName} (${d.qualification}), ${d.specialty.toLowerCase()} at Andhra Hospitals Dental Care{{inCity}}. ${d.focusLine}. Book online.`,
+    description: `${d.displayName} (${d.qualification}), ${d.specialty.toLowerCase()} and owner of Andhra Hospitals Dental Care{{inCity}}. ${d.focusLine}. Book online.`,
     og: `doctor-${d.slug}`,
   });
 }
@@ -30,26 +29,24 @@ export async function generateMetadata({ params }: PageProps<'/doctors/[slug]'>)
 export default async function DoctorPage({ params }: PageProps<'/doctors/[slug]'>) {
   const d = getDoctor((await params).slug);
   if (!d) notFound();
-  const index = siteDoctors.findIndex((x) => x.id === d.id);
   const treats = categories.filter((c) => c.doctors.includes(d.id));
   const guides = articles.filter((a) => a.meta.reviewedBy === d.id);
-  const others = siteDoctors.filter((x) => x.id !== d.id);
   const byAppointment = d.consultationStatus !== 'approved';
   return (
     <>
       <JsonLd data={physicianJsonLd(d)} />
       <PageHeader
         title={d.displayName}
-        crumbs={[{ name: 'Specialists', path: '/doctors' }, { name: d.displayName, path: `/doctors/${d.slug}` }]}
-        badge={<DraftBadge status={d.status} />}
+        crumbs={[{ name: d.displayName, path: `/doctors/${d.slug}` }]}
+       
         aside={
-          <div className="hidden justify-center lg:flex">
-            <Monogram initials={d.initials} tone={index} size="lg" className="!h-72 !w-60 !text-7xl shadow-lift" />
+          <div className="px-2 pb-2 pt-6 sm:px-6">
+            <DoctorPortrait d={d} eager />
           </div>
         }
       >
-        <Monogram initials={d.initials} tone={index} className="mt-4 !flex lg:!hidden" />
-        <p className="mt-4 font-heading text-[1.35rem] text-primaryDeep">
+        <p className="mt-4 inline-flex rounded-full bg-primaryDeep px-4 py-1.5 text-sm font-extrabold text-onDark">{d.role}</p>
+        <p className="mt-3 font-heading text-[1.35rem] text-primaryDeep">
           {d.specialty} · {d.qualification}
         </p>
         <p className="lead mt-3 max-w-2xl">{d.focusLine}.</p>
@@ -83,18 +80,13 @@ export default async function DoctorPage({ params }: PageProps<'/doctors/[slug]'
               ))}
             </ul>
             {d.registrationNumber && <p className="mt-8 text-sm text-textSecondary">Dental Council registration no. {d.registrationNumber}</p>}
-            {!d.registrationNumber && SHOW_BADGES && (
-              <p className="mt-8 text-sm text-textSecondary">
-                Dental Council registration number: to be published. <DraftBadge status="placeholder" />
-              </p>
-            )}
           </div>
           <aside className="space-y-5 lg:sticky lg:top-28 lg:self-start">
             <div className="card overflow-hidden shadow-soft">
               <h2 className="bg-primaryDeep px-6 py-4 text-xl !text-onDark">Consultation</h2>
               {byAppointment ? (
                 <p className="px-6 py-5">
-                  By appointment. Book online or call the clinic to confirm the next visit with {d.shortName}. <DraftBadge status={d.consultationStatus} />
+                  By appointment. Book online or call the clinic to confirm the next visit with {d.shortName}.
                 </p>
               ) : (
                 <ul className="space-y-2 px-6 py-5 text-textSecondary">
@@ -112,7 +104,7 @@ export default async function DoctorPage({ params }: PageProps<'/doctors/[slug]'
             </div>
             {treats.length > 0 && (
               <div className="card p-6 shadow-soft">
-                <h2 className="text-xl">Treatments</h2>
+                <h2 className="text-xl">Treatments at the clinic</h2>
                 <ul className="mt-2">
                   {treats.map((c) => (
                     <li key={c.slug} className="border-b border-border last:border-0">
@@ -132,7 +124,7 @@ export default async function DoctorPage({ params }: PageProps<'/doctors/[slug]'
       {guides.length > 0 && (
         <section className="section !pt-0">
           <div className="container-site">
-            <h2 className="mb-8 text-[1.8rem]">Guides in this field</h2>
+            <h2 className="mb-8 text-[1.8rem]">Guides reviewed by {d.shortName}</h2>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {guides.map((a) => (
                 <ArticleCard key={a.meta.slug} a={a.meta} />
@@ -142,24 +134,6 @@ export default async function DoctorPage({ params }: PageProps<'/doctors/[slug]'
         </section>
       )}
 
-      <section className="border-t border-border bg-surfaceAlt py-14">
-        <div className="container-site">
-          <h2 className="text-[1.8rem]">Other specialists at the clinic</h2>
-          <ul className="mt-6 grid gap-4 md:grid-cols-3">
-            {others.map((o) => (
-              <li key={o.id}>
-                <Link href={`/doctors/${o.slug}`} className="card flex h-full items-center gap-4 p-4 hover:border-primary">
-                  <Monogram initials={o.initials} tone={siteDoctors.indexOf(o)} size="sm" />
-                  <span>
-                    <span className="block font-heading text-lg">{o.displayName}</span>
-                    <span className="block text-sm text-textSecondary">{o.specialty}</span>
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
     </>
   );
 }
